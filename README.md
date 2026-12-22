@@ -7,6 +7,8 @@ Official documentation, troubleshooting, and privacy policies for **PRGROW** app
 - **DeskSwitch - Monitor Control** — Native Windows 11 System-Tray Monitor Input Switcher & DDC/CI Brightness Utility ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/deskswitch/) · [Privacy Policy](deskswitch/PRIVACY.md))
 - **CallGuard - Mic Mute & PTT** — Universal Hardware Mic Mute, Global Push-to-Talk & Floating ON AIR Pill ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/callguard/) · [Privacy Policy](callguard/PRIVACY.md))
 - **MixTray - App Audio Mixer** — Native System-Tray Per-App Audio Mixer, Focus-Window Hotkeys & 1-Click Output Switcher ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/mixtray/) · [Privacy Policy](mixtray/PRIVACY.md))
+- **ClipVault - Smart Clipboard** — Persistent Searchable Clipboard History, Pinned Snippets & Plain-Text Paste ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/clipvault/) · [Privacy Policy](clipvault/PRIVACY.md))
+- **SnapDesk - Window Layouts** — 1-Click Multi-Monitor Workspace Saver, Quick-Snap Zones & Auto-Restore on Wake ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/snapdesk/) · [Privacy Policy](snapdesk/PRIVACY.md))
 
 ### Elgato Marketplace (Stream Deck Plugins)
 
