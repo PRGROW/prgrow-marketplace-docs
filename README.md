@@ -3,8 +3,10 @@
 Official documentation, troubleshooting, and privacy policies for **PRGROW** apps on the **Microsoft Store** and **Elgato Marketplace**:
 
 ### Microsoft Store (Windows 10/11 Apps)
-- **VitalsBar** — Zero-HWiNFO Floating Dark-Glass PC Telemetry & Game Ping HUD ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/vitalsbar/) · [Privacy Policy](vitalsbar/PRIVACY.md))
-- **DeskSwitch** — Native Windows 11 System-Tray Monitor Input Switcher & DDC/CI Brightness Utility ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/deskswitch/) · [Privacy Policy](deskswitch/PRIVACY.md))
+- **VitalsBar - PC Telemetry** — Zero-HWiNFO Floating Dark-Glass PC Telemetry & Game Ping HUD ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/vitalsbar/) · [Privacy Policy](vitalsbar/PRIVACY.md))
+- **DeskSwitch - Monitor Control** — Native Windows 11 System-Tray Monitor Input Switcher & DDC/CI Brightness Utility ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/deskswitch/) · [Privacy Policy](deskswitch/PRIVACY.md))
+- **CallGuard - Mic Mute & PTT** — Universal Hardware Mic Mute, Global Push-to-Talk & Floating ON AIR Pill ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/callguard/) · [Privacy Policy](callguard/PRIVACY.md))
+- **MixTray - App Audio Mixer** — Native System-Tray Per-App Audio Mixer, Focus-Window Hotkeys & 1-Click Output Switcher ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/mixtray/) · [Privacy Policy](mixtray/PRIVACY.md))
 
 ### Elgato Marketplace (Stream Deck Plugins)
 
