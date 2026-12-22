@@ -1,14 +1,14 @@
 # Privacy Policy — RedactShot (Chrome & Edge Extension)
 
 **Last Updated:** December 2026  
-**Publisher:** PRGROW
+**Publisher:** SlateDesk (PRGROW)
 
-RedactShot is a **100% local, offline** browser extension.
+RedactShot processes all screenshots and redactions **100% locally on your device**.
 
-## Data Collection
-- **We collect zero personal data, zero screenshots, and zero browsing history.**
-- Tab captures (`captureVisibleTab`) and sensitive-text coordinate scans run strictly in your browser's local memory only when you click the RedactShot icon (`activeTab`).
-- RedactShot makes **zero network requests** and never uploads images or page contents to any server.
+## Data Collection & Processing
+- **Zero screenshot or page-content uploads:** Tab captures (`captureVisibleTab`) and sensitive-text coordinate scans execute strictly inside your local browser memory when you click the RedactShot icon (`activeTab`).
+- **Zero browsing history or analytics tracking:** RedactShot does not track visited pages, keystrokes, or usage analytics.
+- **Optional Pro Licensing:** If you choose to unlock optional RedactShot Pro features, payment and license-status verification are processed securely by **ExtensionPay** and **Stripe** (`extensionpay.com`). No screenshot or webpage data is ever shared with ExtensionPay or any third party.
 
 ## Support
 Questions or issues: https://github.com/PRGROW/prgrow-marketplace-docs/issues
