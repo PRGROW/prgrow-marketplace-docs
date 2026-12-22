@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PRGROW — Stream Deck Plugins &amp; Setup Guides</title>
+  <style>
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 20% 0%, #102030, var(--bg) 52%); color:var(--text); font:16px/1.6 -apple-system,Segoe UI,sans-serif; }
+    a { color:#60a5fa; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:980px; margin:0 auto; padding:48px 22px; }
+    h1 { font-size:38px; margin:0 0 10px; }
+    p.lead { color:var(--muted); margin:0 0 34px; font-size:18px; }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+    @media (max-width:720px) { .grid { grid-template-columns:1fr; } }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; }
+    .pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    .pro { background:#102938; color:#38bdf8; border:1px solid #38bdf866; }
+    .free { background:#11291e; color:#4ade80; border:1px solid #22c55e66; }
+    .card h2 { margin:0 0 8px; font-size:22px; }
+    .card p { color:var(--muted); margin:0 0 14px; font-size:14.5px; }
+    .links { display:flex; gap:14px; flex-wrap:wrap; font-weight:700; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>PRGROW Stream Deck Suite</h1>
+    <p class="lead">100% local, zero-cloud Elgato Stream Deck plugins — built for speed, reliability, and dark-glass aesthetics.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="pill pro">PRO · WINDOWS</span>
+        <h2>MixDeck Pro</h2>
+        <p>Zero-bloat per-app Windows audio mixer, Active-Window Auto-Volume dial, and 1-tap Headset &harr; Speakers output switcher.</p>
+        <div class="links">
+          <a href="mixdeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixdeck-pro/PRIVACY.md">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill pro">PRO · WINDOWS</span>
+        <h2>DeskSwitch Pro</h2>
+        <p>1-tap DDC/CI monitor input switcher (DisplayPort, HDMI, USB-C), Work &harr; Gaming Desk Scenes, Capture Current Input, and brightness dials.</p>
+        <div class="links">
+          <a href="deskswitch-pro/">Setup Guide &amp; DDC/CI FAQ &rarr;</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch-pro/PRIVACY.md">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill free">FREE · WIN &amp; MACOS</span>
+        <h2>CallDeck</h2>
+        <p>Universal meeting controller with real OS hardware mic mute LED sync, Push-to-Talk, Stream Deck + rotary dials &amp; ON AIR timer across 6 call apps.</p>
+        <div class="links">
+          <a href="https://prgrow.github.io/calldeck/">Interactive Demo &rarr;</a>
+          <a href="https://github.com/PRGROW/calldeck">GitHub</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill free">FREE · WIN &amp; MACOS</span>
+        <h2>WorkspaceDeck</h2>
+        <p>Zero-extension auto-switching Google Workspace plugin — flips automatically across Sheets, Docs, Slides, Gmail, Calendar, Drive &amp; Meet.</p>
+        <div class="links">
+          <a href="https://github.com/PRGROW/workspacedeck">Docs &amp; GitHub &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:34px;color:var(--muted);font-size:14px;">Need support? Open a ticket anytime at <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">PRGROW Support Issues</a>.</p>
+  </div>
+</body>
+</html>

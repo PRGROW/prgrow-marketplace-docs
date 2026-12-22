@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeskSwitch Pro — Official Setup Guide &amp; DDC/CI FAQ</title>
+  <style>
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#fbbf24; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #241b0b, var(--bg) 50%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:900px; margin:0 auto; padding:40px 22px 64px; }
+    .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
+    h1 { font-size:40px; margin:0 0 10px; }
+    .lead { color:var(--muted); font-size:18px; margin:0 0 28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
+    h2 { margin:0 0 12px; font-size:21px; color:#fef3c7; }
+    ul { margin:0; padding-left:20px; color:#cbd5e1; }
+    li { margin-bottom:8px; }
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#fde68a; font-size:14px; }
+    table { width:100%; border-collapse:collapse; margin-top:10px; font-size:14.5px; }
+    th, td { padding:9px 12px; border-bottom:1px solid #223042; text-align:left; }
+    th { color:#94a3b8; font-size:12px; text-transform:uppercase; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="crumb"><a href="../">&larr; PRGROW Suite</a> / DeskSwitch Pro</div>
+    <h1>DeskSwitch Pro</h1>
+    <p class="lead">1-tap native Windows DDC/CI monitor input switcher (DisplayPort, HDMI, USB-C), Work &harr; Gaming Desk Scenes, and live brightness rotary dials.</p>
+
+    <div class="card">
+      <h2>1-Click "Capture Current Input" (Works on Samsung, LG, ASUS &amp; Dell)</h2>
+      <p style="color:#cbd5e1;margin-top:0;">Some monitors (especially Samsung Odyssey, LG UltraGear, and ASUS displays) use brand-specific DDC/CI input codes instead of standard VESA numbers. DeskSwitch Pro solves this in 5 seconds:</p>
+      <ul>
+        <li>Select any <strong>Switch Monitor Input</strong> or <strong>Desk Mode Scene</strong> button in Stream Deck.</li>
+        <li>Look at the <strong>Detected Physical Monitors</strong> panel — DeskSwitch Pro displays the live active input code (for example, <code>Input #3</code> or <code>Input #15</code>).</li>
+        <li>Click <strong>Capture Current Input</strong> to lock in that exact code automatically, give it a custom label (like <code>Gaming PC</code> or <code>Work Mac</code>), and press <strong>Test Switch Now</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>How to Enable DDC/CI on Your Monitor</h2>
+      <ul>
+        <li><strong>Dell / Alienware:</strong> Monitor OSD Menu &rarr; <em>Others</em> &rarr; <em>DDC/CI</em> &rarr; <strong>On</strong>.</li>
+        <li><strong>LG:</strong> Monitor OSD Menu &rarr; <em>General</em> &rarr; <em>DDC/CI</em> &rarr; <strong>On</strong>.</li>
+        <li><strong>Samsung Odyssey:</strong> Monitor OSD Menu &rarr; <em>System</em> &rarr; <em>PC/AV Mode</em> &amp; <em>DDC/CI</em> &rarr; <strong>On</strong>.</li>
+        <li><strong>ASUS / ROG:</strong> Monitor OSD Menu &rarr; <em>System Setup</em> &rarr; <em>DDC/CI</em> &rarr; <strong>On</strong>.</li>
+        <li><strong>BenQ / MSI / Acer:</strong> Monitor OSD Menu &rarr; <em>System / Settings</em> &rarr; <em>DDC/CI</em> &rarr; <strong>On</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Standard VESA VCP Input Codes (0x60)</h2>
+      <table>
+        <thead><tr><th>Port</th><th>Decimal Code</th><th>Hex</th></tr></thead>
+        <tbody>
+          <tr><td>DisplayPort 1</td><td><code>15</code></td><td><code>0x0F</code></td></tr>
+          <tr><td>DisplayPort 2</td><td><code>16</code></td><td><code>0x10</code></td></tr>
+          <tr><td>HDMI 1</td><td><code>17</code></td><td><code>0x11</code></td></tr>
+          <tr><td>HDMI 2</td><td><code>18</code></td><td><code>0x12</code></td></tr>
+          <tr><td>USB-C / Alt Mode</td><td><code>27</code> (or <code>26</code>)</td><td><code>0x1B</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Privacy &amp; Support</h2>
+      <p style="color:#cbd5e1;margin:0;">100% local Windows <code>dxva2.dll</code> execution with zero network calls and zero screen capture. See our <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch-pro/PRIVACY.md">Privacy Policy</a> or reach out on <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
