@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeskSwitch for Windows 11 — Official Setup Guide &amp; DDC/CI FAQ</title>
+  <style>
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#f59e0b; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #261a0a, var(--bg) 50%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:900px; margin:0 auto; padding:40px 22px 64px; }
+    .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
+    h1 { font-size:40px; margin:0 0 10px; }
+    .lead { color:var(--muted); font-size:18px; margin:0 0 28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
+    h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
+    ul { margin:0; padding-left:20px; color:#cbd5e1; }
+    li { margin-bottom:8px; }
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#fcd34d; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="crumb"><a href="../">&larr; PRGROW Suite</a> / DeskSwitch (Windows 11)</div>
+    <h1>DeskSwitch for Windows 11</h1>
+    <p class="lead">Native Windows 11 system-tray DDC/CI monitor input switcher (DisplayPort, HDMI, USB-C), hardware brightness sliders, and Work &harr; Gaming global hotkeys.</p>
+    <div class="card">
+      <h2>Quick Start &amp; Global Hotkeys</h2>
+      <ul>
+        <li>Left-click the <strong>DeskSwitch</strong> icon in your Windows 11 system tray to open the dark-glass flyout right above your clock.</li>
+        <li><strong>Global Hotkeys:</strong> <code>Ctrl+Alt+1</code> Work Mode (85% &middot; DP 1), <code>Ctrl+Alt+2</code> Gaming Mode (100% &middot; HDMI 1), <code>Ctrl+Alt+3</code> Night Mode (20%), and <code>Ctrl+Alt+&uarr;/&darr;</code> to step all monitors &plusmn;10%.</li>
+        <li><strong>Universal Monitor Compatibility:</strong> Make sure <em>DDC/CI</em> is enabled in your monitor's on-screen menu (OSD). If your Samsung, LG, ASUS, or Dell monitor uses non-standard input codes, click <strong>Capture Input</strong> to read its exact active VCP <code>0x60</code> code automatically!</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Privacy &amp; Support</h2>
+      <ul>
+        <li>100% local hardware control with zero internet connections and zero telemetry.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

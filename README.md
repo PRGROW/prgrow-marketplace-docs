@@ -1,6 +1,12 @@
 # PRGROW Stream Deck Plugins — Documentation & Support
 
-Official documentation, troubleshooting, and privacy policies for all **6 PRGROW plugins** on the **Elgato Marketplace**:
+Official documentation, troubleshooting, and privacy policies for **PRGROW** apps on the **Microsoft Store** and **Elgato Marketplace**:
+
+### Microsoft Store (Windows 10/11 Apps)
+- **VitalsBar** — Zero-HWiNFO Floating Dark-Glass PC Telemetry & Game Ping HUD ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/vitalsbar/) · [Privacy Policy](vitalsbar/PRIVACY.md))
+- **DeskSwitch** — Native Windows 11 System-Tray Monitor Input Switcher & DDC/CI Brightness Utility ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/deskswitch/) · [Privacy Policy](deskswitch/PRIVACY.md))
+
+### Elgato Marketplace (Stream Deck Plugins)
 
 - **MixDeck Pro** — Zero-Bloat Windows Per-App Audio Mixer, Active-Window Auto-Volume Dial & 1-Tap Output Switcher ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/mixdeck-pro/) · [Privacy Policy](mixdeck-pro/PRIVACY.md))
 - **DeskSwitch Pro** — 1-Tap DDC/CI Monitor Input Switcher (HDMI/DP/USB-C), Desk Mode Scenes & Brightness Rotary Dials ([Setup Guide](https://prgrow.github.io/prgrow-marketplace-docs/deskswitch-pro/) · [Privacy Policy](deskswitch-pro/PRIVACY.md))
