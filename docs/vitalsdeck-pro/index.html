@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VitalsDeck Pro — Official Setup Guide &amp; Support</title>
+  <style>
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 50%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:900px; margin:0 auto; padding:40px 22px 64px; }
+    .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
+    h1 { font-size:40px; margin:0 0 10px; }
+    .lead { color:var(--muted); font-size:18px; margin:0 0 28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
+    h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
+    ul { margin:0; padding-left:20px; color:#cbd5e1; }
+    li { margin-bottom:8px; }
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="crumb"><a href="../">&larr; PRGROW Suite</a> / VitalsDeck Pro</div>
+    <h1>VitalsDeck Pro</h1>
+    <p class="lead">Zero-HWiNFO native Windows PC telemetry &amp; network pulse gauges with live dark-glass sparklines, thermal/ping alert rings, and touchstrip dials.</p>
+
+    <div class="card">
+      <h2>Quick Start (30 Seconds)</h2>
+      <ul>
+        <li>Install <strong>VitalsDeck Pro</strong> from the Elgato Marketplace (requires Windows 10/11 and Stream Deck 7.1+).</li>
+        <li>On first launch, VitalsDeck Pro automatically installs a tailored dark-glass telemetry dashboard for your connected Stream Deck (XL, MK.2, +, Neo, or Mini) — including <strong>4 live telemetry dials on Stream Deck +</strong>.</li>
+        <li><strong>Zero HWiNFO, zero OpenHardwareMonitor, and zero administrator privileges required.</strong> Telemetry runs via a tiny 12.5 KB native Windows helper.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Live Telemetry Actions Included</h2>
+      <ul>
+        <li><strong>CPU Load &amp; Sparkline:</strong> Real-time Win32 CPU percentage with 24-sample scrolling sparkline and peak tracker. Tap key to reset peak.</li>
+        <li><strong>GPU Temp &amp; Load (Native NVIDIA NVML):</strong> Live GPU temperature (&deg;C or &deg;F), core utilization %, and VRAM usage ring directly from NVIDIA's driver library (<code>nvml.dll</code>). Tap key to cycle <em>Temp &rarr; Load &rarr; VRAM</em>.</li>
+        <li><strong>RAM Usage Gauge:</strong> Live physical RAM % sparkline or GB Used radial ring. Tap key to toggle between <em>%</em> and <em>GB</em> views.</li>
+        <li><strong>Network Speed Pulse:</strong> Live download and upload Mbps throughput with auto-scaling sparkline. Tap key to toggle <em>Download / Upload</em> focus.</li>
+        <li><strong>Game &amp; Net Ping:</strong> Live ICMP latency (ms) and jitter sparkline to <code>1.1.1.1</code>, <code>8.8.8.8</code>, or any custom host/game server IP. Shifts automatically from Emerald &rarr; Amber &rarr; Red on lag spikes.</li>
+        <li><strong>Disk Free Space:</strong> Live SSD/HDD free space and usage ring for any mounted Windows drive letter. Tap key to cycle mounted drives.</li>
+        <li><strong>Live Vitals Dial (Stream Deck +):</strong> Live touchstrip bar &amp; readout. Twist dial or tap touchstrip to cycle <em>CPU &rarr; GPU Temp &rarr; GPU Load &rarr; RAM &rarr; Net &rarr; Ping &rarr; Disk</em>; press dial to toggle &deg;C/&deg;F or reset peaks.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Troubleshooting &amp; FAQ</h2>
+      <ul>
+        <li><strong>Why does GPU show "N/A"?</strong> Native zero-admin GPU temperature/load reading uses NVIDIA's built-in <code>nvml.dll</code> driver library (installed automatically with all NVIDIA GeForce/RTX drivers). On AMD or integrated-only GPUs, CPU, RAM, Network, Ping, and Disk gauges continue working at full speed.</li>
+        <li><strong>How do I switch between &deg;C and &deg;F or change alert thresholds?</strong> Click any VitalsDeck Pro key in the Stream Deck desktop app to open the Property Inspector — you can switch Celsius/Fahrenheit, set your custom ping host, and tune GPU temperature and ping spike red-alert limits.</li>
+        <li><strong>Privacy &amp; Support:</strong> 100% local telemetry. Read our <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsdeck-pro/PRIVACY.md">Privacy Policy</a> or open a ticket on <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support</a>.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
