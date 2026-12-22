@@ -3,115 +3,104 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>PRGROW — Stream Deck Plugins &amp; Setup Guides</title>
+  <title>PRGROW — Windows 11 Apps &amp; Stream Deck Plugins</title>
   <style>
     :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; }
     * { box-sizing:border-box; }
     body { margin:0; background:radial-gradient(circle at 20% 0%, #102030, var(--bg) 52%); color:var(--text); font:16px/1.6 -apple-system,Segoe UI,sans-serif; }
     a { color:#60a5fa; text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .wrap { max-width:980px; margin:0 auto; padding:48px 22px; }
-    h1 { font-size:38px; margin:0 0 10px; }
-    p.lead { color:var(--muted); margin:0 0 34px; font-size:18px; }
+    .wrap { max-width:1020px; margin:0 auto; padding:48px 22px 64px; }
+    h1 { font-size:40px; margin:0 0 10px; letter-spacing:-0.4px; }
+    p.lead { color:var(--muted); margin:0 0 32px; font-size:18px; }
+    .section-title { font-size:20px; font-weight:800; margin:34px 0 14px; color:#e2e8f0; display:flex; align-items:center; gap:10px; }
+    .section-title span { font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; background:#142234; color:#93c5fd; border:1px solid #2b4464; }
     .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
     @media (max-width:720px) { .grid { grid-template-columns:1fr; } }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; }
-    .pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; }
+    .pill { display:inline-block; font-size:11.5px; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:10px; align-self:flex-start; }
+    .store { background:#1c1634; color:#c4b5fd; border:1px solid #a78bfa66; }
     .pro { background:#102938; color:#38bdf8; border:1px solid #38bdf866; }
     .free { background:#11291e; color:#4ade80; border:1px solid #22c55e66; }
-    .card h2 { margin:0 0 8px; font-size:22px; }
-    .card p { color:var(--muted); margin:0 0 14px; font-size:14.5px; }
+    .card h2 { margin:0 0 8px; font-size:21px; }
+    .card p { color:var(--muted); margin:0 0 14px; font-size:14.5px; flex:1; }
     .links { display:flex; gap:14px; flex-wrap:wrap; font-weight:700; font-size:14px; }
+    .cta { color:#34d399; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>PRGROW Stream Deck Suite</h1>
-    <p class="lead">6 local, zero-cloud Elgato Stream Deck plugins — built for speed, reliability, and dark-glass aesthetics.</p>
+    <h1>PRGROW Software Suite</h1>
+    <p class="lead">12 native, 100% local &amp; offline utilities across <strong>Microsoft Store (Windows 11)</strong> and <strong>Elgato Stream Deck</strong> &mdash; built for speed, dark-glass clarity, and zero subscriptions.</p>
+
+    <div class="section-title">Windows 11 Desktop Apps <span>Microsoft Store &middot; 7-Day Free Trials</span></div>
     <div class="grid">
       <div class="card">
-        <span class="pill pro">WINDOWS 11 APP · MICROSOFT STORE</span>
-        <h2>VitalsBar</h2>
-        <p>Featherweight dark-glass floating PC telemetry &amp; game ping pill with expandable 6-card live sparklines &amp; click-through overlay — zero HWiNFO.</p>
+        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+        <h2>ClipVault &mdash; Smart Clipboard</h2>
+        <p>Persistent searchable Windows 11 clipboard history manager surviving reboots, pinned snippets vault, 1-click Plain-Text Paste &amp; Privacy Pause mode.</p>
         <div class="links">
-          <a href="vitalsbar/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsbar/PRIVACY.md">Privacy Policy</a>
+          <a class="cta" href="https://apps.microsoft.com/detail/9PL4HBX3N2DS">Microsoft Store &rarr;</a>
+          <a href="clipvault/">Demo &amp; Guide</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/clipvault/PRIVACY.md">Privacy</a>
         </div>
       </div>
       <div class="card">
-        <span class="pill pro">WINDOWS 11 APP · MICROSOFT STORE</span>
-        <h2>DeskSwitch</h2>
+        <span class="pill store">WINDOWS 11 &middot; $5.99 + 7-DAY TRIAL</span>
+        <h2>SnapDesk &mdash; Window Layouts</h2>
+        <p>1-click multi-monitor Windows 11 workspace saver &amp; restorer with global hotkeys, 8 Quick-Snap zones &amp; automatic monitor-wake restore.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9PL528BFP8P8">Microsoft Store &rarr;</a>
+          <a href="snapdesk/">Demo &amp; Guide</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/snapdesk/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+        <h2>VitalsBar &mdash; PC Telemetry</h2>
+        <p>Featherweight dark-glass floating PC telemetry &amp; game ping pill with expandable 6-card live sparklines &amp; click-through overlay &mdash; zero HWiNFO.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9P9H8KMMK42D">Microsoft Store &rarr;</a>
+          <a href="vitalsbar/">Demo &amp; Guide</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsbar/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill store">WINDOWS 11 &middot; $5.99 + 7-DAY TRIAL</span>
+        <h2>DeskSwitch &mdash; Monitor Control</h2>
         <p>Native Windows 11 tray DDC/CI monitor input switcher (DP / HDMI / USB-C), hardware brightness sliders, Capture Current Input &amp; Work/Gaming hotkeys.</p>
         <div class="links">
-          <a href="deskswitch/">Setup Guide &amp; DDC/CI FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch/PRIVACY.md">Privacy Policy</a>
+          <a class="cta" href="https://apps.microsoft.com/detail/9NCNRLML69RH">Microsoft Store &rarr;</a>
+          <a href="deskswitch/">Demo &amp; Guide</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch/PRIVACY.md">Privacy</a>
         </div>
       </div>
       <div class="card">
-        <span class="pill pro">WINDOWS 11 APP · MICROSOFT STORE</span>
-        <h2>CallGuard &mdash; Mic Mute &amp; PTT</h2>
-        <p>Universal Windows 11 OS hardware mic mute, global Push-to-Talk, and floating red/green ON AIR meeting indicator across 6 call apps.</p>
-        <div class="links">
-          <a href="callguard/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/callguard/PRIVACY.md">Privacy Policy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill pro">WINDOWS 11 APP · MICROSOFT STORE</span>
+        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
         <h2>MixTray &mdash; App Audio Mixer</h2>
         <p>Native Windows 11 system-tray per-app audio mixer, active-game volume hotkeys &amp; 1-click Headset &harr; Speakers output switching.</p>
         <div class="links">
-          <a href="mixtray/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixtray/PRIVACY.md">Privacy Policy</a>
+          <a class="cta" href="https://apps.microsoft.com/detail/9P7XMHKQFT7Q">Microsoft Store &rarr;</a>
+          <a href="mixtray/">Demo &amp; Guide</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixtray/PRIVACY.md">Privacy</a>
         </div>
       </div>
       <div class="card">
-        <span class="pill pro">WINDOWS 11 APP · MICROSOFT STORE</span>
-        <h2>ClipVault &mdash; Smart Clipboard</h2>
-        <p>Persistent searchable Windows 11 clipboard history manager, pinned snippets vault, plain-text paste &amp; Privacy Pause mode &mdash; 100% offline.</p>
+        <span class="pill store">WINDOWS 11 &middot; $3.99 + 7-DAY TRIAL</span>
+        <h2>CallGuard &mdash; Mic Mute &amp; PTT</h2>
+        <p>Universal Windows 11 OS hardware mic mute, global Push-to-Talk, and floating red/green ON AIR meeting indicator across 6 call apps.</p>
         <div class="links">
-          <a href="clipvault/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/clipvault/PRIVACY.md">Privacy Policy</a>
+          <a class="cta" href="https://apps.microsoft.com/detail/9NP6P936WCJT">Microsoft Store &rarr;</a>
+          <a href="callguard/">Demo &amp; Guide</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/callguard/PRIVACY.md">Privacy</a>
         </div>
       </div>
+    </div>
+
+    <div class="section-title">Elgato Stream Deck Plugins <span>SDK v3 &middot; Free &amp; Pro</span></div>
+    <div class="grid">
       <div class="card">
-        <span class="pill pro">WINDOWS 11 APP · MICROSOFT STORE</span>
-        <h2>SnapDesk &mdash; Window Layouts</h2>
-        <p>1-click multi-monitor Windows 11 workspace saver &amp; restorer with quick-snap zones, global hotkeys &amp; auto-restore on monitor wake.</p>
-        <div class="links">
-          <a href="snapdesk/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/snapdesk/PRIVACY.md">Privacy Policy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill pro">PRO · WINDOWS</span>
-        <h2>MixDeck Pro</h2>
-        <p>Zero-bloat per-app Windows audio mixer, Active-Window Auto-Volume dial, and 1-tap Headset &harr; Speakers output switcher.</p>
-        <div class="links">
-          <a href="mixdeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixdeck-pro/PRIVACY.md">Privacy Policy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill pro">PRO · WINDOWS</span>
-        <h2>DeskSwitch Pro</h2>
-        <p>1-tap DDC/CI monitor input switcher (DisplayPort, HDMI, USB-C), Work &harr; Gaming Desk Scenes, Capture Current Input, and brightness dials.</p>
-        <div class="links">
-          <a href="deskswitch-pro/">Setup Guide &amp; DDC/CI FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch-pro/PRIVACY.md">Privacy Policy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill pro">PRO · WINDOWS</span>
-        <h2>VitalsDeck Pro</h2>
-        <p>Zero-HWiNFO native Windows PC telemetry &amp; network pulse gauges with live sparklines, NVIDIA NVML GPU temp/load, ping alerts &amp; touchstrip dials.</p>
-        <div class="links">
-          <a href="vitalsdeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsdeck-pro/PRIVACY.md">Privacy Policy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill pro">PRO · WIN &amp; MACOS</span>
+        <span class="pill pro">PRO &middot; WIN &amp; MACOS</span>
         <h2>OfficeDeck Pro</h2>
         <p>Auto-switching Microsoft 365 &amp; Excel power-user suite across desktop apps and web tabs for Excel, Word, PowerPoint, Outlook &amp; OneNote.</p>
         <div class="links">
@@ -120,7 +109,34 @@
         </div>
       </div>
       <div class="card">
-        <span class="pill free">FREE · WIN &amp; MACOS</span>
+        <span class="pill pro">PRO &middot; WINDOWS</span>
+        <h2>MixDeck Pro</h2>
+        <p>Zero-bloat per-app Windows audio mixer, Active-Window Auto-Volume dial, and 1-tap Headset &harr; Speakers output switcher.</p>
+        <div class="links">
+          <a href="mixdeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixdeck-pro/PRIVACY.md">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill pro">PRO &middot; WINDOWS</span>
+        <h2>DeskSwitch Pro</h2>
+        <p>1-tap DDC/CI monitor input switcher (DisplayPort, HDMI, USB-C), Work &harr; Gaming Desk Scenes, Capture Current Input, and brightness dials.</p>
+        <div class="links">
+          <a href="deskswitch-pro/">Setup Guide &amp; DDC/CI FAQ &rarr;</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch-pro/PRIVACY.md">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill pro">PRO &middot; WINDOWS</span>
+        <h2>VitalsDeck Pro</h2>
+        <p>Zero-HWiNFO native Windows PC telemetry &amp; network pulse gauges with live sparklines, NVIDIA NVML GPU temp/load, ping alerts &amp; touchstrip dials.</p>
+        <div class="links">
+          <a href="vitalsdeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsdeck-pro/PRIVACY.md">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill free">FREE &middot; WIN &amp; MACOS</span>
         <h2>CallDeck</h2>
         <p>Universal meeting controller with real OS hardware mic mute LED sync, Push-to-Talk, Stream Deck + rotary dials &amp; ON AIR timer across 6 call apps.</p>
         <div class="links">
@@ -129,15 +145,16 @@
         </div>
       </div>
       <div class="card">
-        <span class="pill free">FREE · WIN &amp; MACOS</span>
+        <span class="pill free">FREE &middot; WIN &amp; MACOS</span>
         <h2>WorkspaceDeck</h2>
-        <p>Zero-extension auto-switching Google Workspace plugin — flips automatically across Sheets, Docs, Slides, Gmail, Calendar, Drive &amp; Meet.</p>
+        <p>Zero-extension auto-switching Google Workspace plugin &mdash; flips automatically across Sheets, Docs, Slides, Gmail, Calendar, Drive &amp; Meet.</p>
         <div class="links">
           <a href="https://github.com/PRGROW/workspacedeck">Docs &amp; GitHub &rarr;</a>
         </div>
       </div>
     </div>
-    <p style="margin-top:34px;color:var(--muted);font-size:14px;">Need support? Open a ticket anytime at <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">PRGROW Support Issues</a>.</p>
+
+    <p style="margin-top:36px;color:var(--muted);font-size:14px;">Explore <a href="https://github.com/PRGROW">github.com/PRGROW</a> or open a support ticket anytime at <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">PRGROW Support Issues</a>.</p>
   </div>
 </body>
 </html>
