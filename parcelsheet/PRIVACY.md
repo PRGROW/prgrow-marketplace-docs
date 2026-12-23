@@ -1,24 +1,21 @@
-# Privacy Policy — ParcelSheet (Google Sheets Add-on)
+# Privacy Policy — ParcelSheet & ParcelSheet Pro
 
 *Last updated: December 22, 2026*  
 *Developer: SlateDesk*
 
-## 1. Zero Cloud Storage of Your Spreadsheet Data
-ParcelSheet operates directly inside your Google Sheet using Google Apps Script (`spreadsheets.currentonly` scope — access is restricted strictly to the active spreadsheet you open the add-on inside). SlateDesk operates **no backend server** and never stores, logs, sells, or shares your spreadsheet contents, APNs, owner lookups, or generated PDFs.
+## 1. 100% Local Processing — Zero Cloud Storage
+**ParcelSheet Pro** (Chrome & Microsoft Edge Side Panel Extension) and **ParcelSheet** (Google Sheets Add-on) operate with **zero developer backend servers**. SlateDesk never collects, transmits, logs, stores, sells, or shares your APNs, line lists, spreadsheets, or generated PDFs.
 
-## 2. External Public GIS & Basemap Requests
-When you run a parcel lookup, ParcelSheet sends only the APN/County or street address you selected directly to:
-- Authoritative public state/county ArcGIS REST parcel servers (25 built-in statewide endpoints or a county ArcGIS URL you explicitly configure).
-- US Census Bureau Public Geocoder (`geocoding.geo.census.gov`) when looking up by street address.
-- Esri World Imagery / World Street Map (`server.arcgisonline.com`) when rendering aerial or street basemap exhibits.
+## 2. Browser Extension Permissions (`ParcelSheet Pro`)
+- `debugger` & `tabs`: Used strictly while you run a batch to open the official public county CAD/assessor webpage in a background tab and call Chromium's native `Page.printToPDF` / `Page.captureScreenshot` APIs. The debugger detaches and closes the temporary tab immediately after each batch.
+- `<all_urls>`: Required to query official public state/county ArcGIS parcel servers and county assessor websites across US counties. Requests occur only when triggered by the user.
+- `downloads` & `storage`: Used solely to save merged PDFs/CSVs to your Downloads folder and persist your saved county URL templates locally in `chrome.storage.local`.
 
-PDF generation runs **100% locally in your browser** using your sidebar canvas.
+## 3. External Public GIS & County Websites
+Lookups communicate directly from your browser with public state/county ArcGIS REST parcel layers, US Census TIGERweb, Esri basemaps, and official public county CAD portals. All PDF merging runs locally in your browser using MIT-licensed `pdf-lib`.
 
-## 3. Optional Pro License Verification
-If you activate an optional **ParcelSheet Pro** license key, ParcelSheet validates your license key directly against **Lemon Squeezy** (`api.lemonsqueezy.com`), our Merchant of Record. No spreadsheet data is ever sent to Lemon Squeezy.
-
-## 4. Google API Services User Data Policy
-ParcelSheet's use and transfer of information received from Google APIs adheres strictly to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+## 4. Pro Subscriptions (ExtensionPay & Stripe)
+Optional Pro subscriptions are processed directly by **ExtensionPay** and **Stripe**. SlateDesk never receives payment card information, and zero parcel or spreadsheet data is sent to billing providers.
 
 ## 5. Contact & Support
-Questions, county requests, or privacy inquiries: https://github.com/PRGROW/prgrow-marketplace-docs/issues
+Questions or privacy inquiries: https://github.com/PRGROW/prgrow-marketplace-docs/issues
