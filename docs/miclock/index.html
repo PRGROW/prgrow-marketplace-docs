@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MicLock — Lock Windows 11 Microphone Volume &amp; Stop Auto Gain Drift (AGC)</title>
+  <meta name="description" content="Stop Discord, Teams, Zoom, Chrome, and games from changing your Windows 11 microphone volume. Lock mic gain under 260ms and pin your default mic &amp; speaker." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/miclock/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MicLock — Lock Windows 11 Microphone Volume &amp; Stop Auto Gain Drift (AGC)" />
+  <meta property="og:description" content="Stop Discord, Teams, Zoom, Chrome, and games from changing your Windows 11 microphone volume. Lock mic gain under 260ms and pin your default mic &amp; speaker." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/miclock/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/miclock-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MicLock — Lock Windows 11 Microphone Volume &amp; Stop Auto Gain Drift (AGC)" />
+  <meta name="twitter:description" content="Stop Discord, Teams, Zoom, Chrome, and games from changing your Windows 11 microphone volume. Lock mic gain under 260ms and pin your default mic &amp; speaker." />
+  <meta name="twitter:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/miclock-hero.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MicLock - Mic Volume Lock", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 11, Windows 10", "url": "https://prgrow.github.io/prgrow-marketplace-docs/miclock/", "downloadUrl": "https://apps.microsoft.com/detail/9MTL9VGGFCB4", "image": "https://prgrow.github.io/prgrow-marketplace-docs/media/miclock-hero.jpg", "description": "Stop Discord, Teams, Zoom, Chrome, and games from changing your Windows 11 microphone volume. Lock mic gain under 260ms and pin your default mic & speaker.", "publisher": {"@type": "Organization", "name": "PRGROW / SlateDesk", "url": "https://prgrow.github.io/prgrow-marketplace-docs/"}, "offers": {"@type": "Offer", "price": "4.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://apps.microsoft.com/detail/9MTL9VGGFCB4"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does MicLock stop Discord, Teams, or games from lowering my mic volume?", "acceptedAnswer": {"@type": "Answer", "text": "MicLock monitors Windows Core Audio (WASAPI) endpoint volume locally and snaps any unauthorized automatic gain adjustment back to your locked percentage in under 260ms."}}, {"@type": "Question", "name": "Does MicLock install virtual audio drivers?", "acceptedAnswer": {"@type": "Answer", "text": "No. MicLock uses native Windows Core Audio APIs directly — zero virtual cables, zero audio latency, and zero admin privileges required."}}, {"@type": "Question", "name": "Will MicLock interfere with my mute button or Push-to-Talk?", "acceptedAnswer": {"@type": "Answer", "text": "No. MicLock only guards the gain level percentage and default device selection; hardware and software mute states remain untouched."}}]}</script>
+  <style>
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 52%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:920px; margin:0 auto; padding:38px 22px 68px; }
+    .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
+    .hero-head { display:flex; align-items:center; gap:18px; margin-bottom:12px; }
+    .app-icon { width:64px; height:64px; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+    h1 { font-size:38px; margin:0; line-height:1.15; letter-spacing:-0.4px; }
+    .sub-pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-top:6px; }
+    .lead { color:var(--muted); font-size:18px; margin:12px 0 22px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px; }
+    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; font-size:15px; }
+    .cta-btn:hover { text-decoration:none; opacity:0.92; }
+    .cta-sec { display:inline-block; background:#182334; color:#e2e8f0; border:1px solid #334155; font-weight:700; padding:10px 18px; border-radius:10px; font-size:14.5px; }
+    .cta-sec:hover { text-decoration:none; border-color:var(--accent); }
+    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
+    h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
+    ul { margin:0; padding-left:20px; color:#cbd5e1; }
+    li { margin-bottom:8px; }
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
+    .faq-item { border-top:1px solid #223044; padding:12px 0; }
+    .faq-item:first-of-type { border-top:0; padding-top:4px; }
+    .faq-item summary { cursor:pointer; font-weight:700; color:#f8fafc; font-size:15.5px; }
+    .faq-item p { margin:8px 0 0; color:#cbd5e1; font-size:14.5px; }
+    .rel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media (max-width:720px) { .rel-grid { grid-template-columns:1fr; } h1 { font-size:30px; } }
+    .rel-card { background:#0e1520; border:1px solid #24364e; border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; color:#f1f5f9; }
+    .rel-card:hover { border-color:var(--accent); text-decoration:none; }
+    .rel-tag { font-size:11px; font-weight:700; color:#94a3b8; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / MicLock (Windows 11)</div>
+    <div class="hero-head">
+      <img class="app-icon" src="../media/miclock-icon.png" alt="MicLock icon" />
+      <div>
+        <h1>MicLock &mdash; Mic Volume Lock</h1>
+        <span class="sub-pill">100% OFFLINE &middot; WINDOWS 11 &middot; $4.99 ONE-TIME + 7-DAY FREE TRIAL</span>
+      </div>
+    </div>
+    <p class="lead">Stop video call apps, browsers, and games from hijacking your Windows 11 microphone volume — snaps automatic gain drift back in under 260ms and pins your default mic & speaker.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://apps.microsoft.com/detail/9MTL9VGGFCB4">Get MicLock on Microsoft Store &mdash; $4.99 (7-Day Free Trial) &rarr;</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/miclock/PRIVACY.md">Privacy Policy</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">Support</a>
+    </div>
+    <img class="demo-img" src="../media/miclock-hero.jpg" alt="MicLock for Windows 11 preview" />
+    <div class="card">
+      <h2>Key Features &amp; Quick Start</h2>
+      <ul>
+        <li>Lock one specific microphone or <strong>ALL active microphones</strong> at your exact percentage (<code>1%&ndash;100%</code>) with a live counter showing blocked AGC hijacks.</li>
+        <li>Pin your preferred <strong>Default Microphone &amp; Speaker</strong> so plugging in an HDMI monitor, controller, or Bluetooth headset never steals Windows audio.</li>
+        <li>If you unplug a pinned USB mic or headset, MicLock pauses cleanly and re-pins it automatically the instant you reconnect it.</li>
+        <li>Press <code>Ctrl+Alt+L</code> anytime to pause or resume locking — never fights hardware mute buttons or Stream Deck mute plugins.</li>
+      </ul>
+    </div>
+    <div class="card"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How does MicLock stop Discord, Teams, or games from lowering my mic volume?</summary><p>MicLock monitors Windows Core Audio (WASAPI) endpoint volume locally and snaps any unauthorized automatic gain adjustment back to your locked percentage in under 260ms.</p></details><details class="faq-item"><summary>Does MicLock install virtual audio drivers?</summary><p>No. MicLock uses native Windows Core Audio APIs directly — zero virtual cables, zero audio latency, and zero admin privileges required.</p></details><details class="faq-item"><summary>Will MicLock interfere with my mute button or Push-to-Talk?</summary><p>No. MicLock only guards the gain level percentage and default device selection; hardware and software mute states remain untouched.</p></details></div>
+    <div class="card"><h2>Related Offline Tools</h2><div class="rel-grid"><a class="rel-card" href="../callguard/"><span class="rel-tag">Windows 11 · $3.99 + 7-Day Trial</span><strong>CallGuard — Mic Mute &amp; PTT</strong></a><a class="rel-card" href="../mixtray/"><span class="rel-tag">Windows 11 · $4.99 + 7-Day Trial</span><strong>MixTray — App Audio Mixer</strong></a><a class="rel-card" href="../calldeck/"><span class="rel-tag">FREE · OPEN SOURCE · WIN &amp; MACOS</span><strong>CallDeck — Universal Meeting Mute &amp; PTT</strong></a></div></div>
+    <div class="card">
+      <h2>Privacy &amp; Support</h2>
+      <ul>
+        <li>100% offline native desktop utility &mdash; zero cloud uploads, zero accounts, zero subscriptions, zero telemetry.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/miclock/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a> &middot; <a href="../">Browse all 25 SlateDesk tools</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

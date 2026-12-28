@@ -3,47 +3,88 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DropConvert for Windows 11 — Official Setup Guide &amp; Support</title>
+  <title>DropConvert — Offline Batch Image Converter (HEIC, WebP, PNG, JPG, ICO) for Windows 11</title>
+  <meta name="description" content="Offline drag-and-drop Windows 11 batch image converter for HEIC, WebP, PNG, JPG, GIF, and TIFF with smart resize presets and EXIF/GPS metadata stripping." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/dropconvert/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DropConvert — Offline Batch Image Converter (HEIC, WebP, PNG, JPG, ICO) for Windows 11" />
+  <meta property="og:description" content="Offline drag-and-drop Windows 11 batch image converter for HEIC, WebP, PNG, JPG, GIF, and TIFF with smart resize presets and EXIF/GPS metadata stripping." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/dropconvert/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/dropconvert-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DropConvert — Offline Batch Image Converter (HEIC, WebP, PNG, JPG, ICO) for Windows 11" />
+  <meta name="twitter:description" content="Offline drag-and-drop Windows 11 batch image converter for HEIC, WebP, PNG, JPG, GIF, and TIFF with smart resize presets and EXIF/GPS metadata stripping." />
+  <meta name="twitter:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/dropconvert-hero.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DropConvert - Image Converter", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 11, Windows 10", "url": "https://prgrow.github.io/prgrow-marketplace-docs/dropconvert/", "downloadUrl": "https://apps.microsoft.com/detail/9P568DTZVN44", "image": "https://prgrow.github.io/prgrow-marketplace-docs/media/dropconvert-hero.jpg", "description": "Offline drag-and-drop Windows 11 batch image converter for HEIC, WebP, PNG, JPG, GIF, and TIFF with smart resize presets and EXIF/GPS metadata stripping.", "publisher": {"@type": "Organization", "name": "PRGROW / SlateDesk", "url": "https://prgrow.github.io/prgrow-marketplace-docs/"}, "offers": {"@type": "Offer", "price": "4.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://apps.microsoft.com/detail/9P568DTZVN44"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can DropConvert convert iPhone HEIC photos to JPG or PNG offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. DropConvert decodes HEIC, WebP, PNG, JPG, GIF, BMP, and TIFF locally using Windows Imaging Component codecs without uploading your photos anywhere."}}, {"@type": "Question", "name": "Does DropConvert remove GPS location tags from photos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Keep Strip EXIF/GPS enabled to remove GPS coordinates, camera serials, and timestamps from every converted image."}}]}</script>
   <style>
     :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#34d399; }
     * { box-sizing:border-box; }
-    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d281f, var(--bg) 50%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 52%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
     a { color:var(--accent); text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .wrap { max-width:900px; margin:0 auto; padding:40px 22px 64px; }
+    .wrap { max-width:920px; margin:0 auto; padding:38px 22px 68px; }
     .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
-    h1 { font-size:40px; margin:0 0 10px; }
-    .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
-    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
-    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; margin:0 0 24px; }
+    .hero-head { display:flex; align-items:center; gap:18px; margin-bottom:12px; }
+    .app-icon { width:64px; height:64px; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+    h1 { font-size:38px; margin:0; line-height:1.15; letter-spacing:-0.4px; }
+    .sub-pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-top:6px; }
+    .lead { color:var(--muted); font-size:18px; margin:12px 0 22px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px; }
+    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; font-size:15px; }
     .cta-btn:hover { text-decoration:none; opacity:0.92; }
+    .cta-sec { display:inline-block; background:#182334; color:#e2e8f0; border:1px solid #334155; font-weight:700; padding:10px 18px; border-radius:10px; font-size:14.5px; }
+    .cta-sec:hover { text-decoration:none; border-color:var(--accent); }
+    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
     h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
     ul { margin:0; padding-left:20px; color:#cbd5e1; }
     li { margin-bottom:8px; }
-    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#6ee7b7; font-size:14px; }
-  </style>
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
+    .faq-item { border-top:1px solid #223044; padding:12px 0; }
+    .faq-item:first-of-type { border-top:0; padding-top:4px; }
+    .faq-item summary { cursor:pointer; font-weight:700; color:#f8fafc; font-size:15.5px; }
+    .faq-item p { margin:8px 0 0; color:#cbd5e1; font-size:14.5px; }
+    .rel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media (max-width:720px) { .rel-grid { grid-template-columns:1fr; } h1 { font-size:30px; } }
+    .rel-card { background:#0e1520; border:1px solid #24364e; border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; color:#f1f5f9; }
+    .rel-card:hover { border-color:var(--accent); text-decoration:none; }
+    .rel-tag { font-size:11px; font-weight:700; color:#94a3b8; }
+</style>
 </head>
 <body>
   <div class="wrap">
-    <div class="crumb"><a href="../">&larr; PRGROW Suite</a> / DropConvert (Windows 11)</div>
-    <h1>DropConvert &mdash; Image Converter</h1>
-    <p class="lead">Offline drag-and-drop Windows 11 batch image converter (HEIC, WebP, PNG, JPG, GIF, TIFF &rarr; PNG, JPG, ICO, BMP, TIFF) with smart resizing and 1-click EXIF/GPS stripping.</p>
-    <a class="cta-btn" href="https://apps.microsoft.com/detail/9P568DTZVN44">Get DropConvert on Microsoft Store &mdash; $4.99 (7-Day Free Trial) &rarr;</a>
-    <img class="demo-img" src="../media/dropconvert-preview.gif" alt="DropConvert for Windows 11 animated demo" />
+    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / DropConvert (Windows 11)</div>
+    <div class="hero-head">
+      <img class="app-icon" src="../media/dropconvert-icon.png" alt="DropConvert icon" />
+      <div>
+        <h1>DropConvert &mdash; Image Converter</h1>
+        <span class="sub-pill">100% OFFLINE &middot; WINDOWS 11 &middot; $4.99 ONE-TIME + 7-DAY FREE TRIAL</span>
+      </div>
+    </div>
+    <p class="lead">Offline drag-and-drop Windows 11 batch image converter (HEIC/WebP/PNG/JPG/GIF/TIFF &rarr; PNG/JPG/ICO/BMP/TIFF) with smart resize presets and automatic EXIF/GPS privacy stripping.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://apps.microsoft.com/detail/9P568DTZVN44">Get DropConvert on Microsoft Store &mdash; $4.99 (7-Day Free Trial) &rarr;</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/dropconvert/PRIVACY.md">Privacy Policy</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">Support</a>
+    </div>
+    <img class="demo-img" src="../media/dropconvert-preview.gif" alt="DropConvert for Windows 11 preview" />
     <div class="card">
-      <h2>Quick Start &amp; Controls</h2>
+      <h2>Key Features &amp; Quick Start</h2>
       <ul>
-        <li>Pick your target format (<code>PNG</code>, <code>JPG</code>, <code>ICO</code>, <code>BMP</code>, or <code>TIFF</code>) and optional resize preset, then drag 1 or 100 files (or an entire folder) straight onto the dropzone.</li>
-        <li>Click <strong>Mini Pill</strong> (or press <code>Ctrl+Alt+C</code>) to keep a compact always-on-top dropzone parked in the corner of your screen.</li>
-        <li>Keep <strong>Strip EXIF &amp; GPS location metadata</strong> checked to wipe camera location tags before sharing photos online. Originals are never overwritten.</li>
+        <li>Drop single images, dozens of iPhone <code>.heic</code> photos, or entire folders into <strong>DropConvert</strong> for instant multi-threaded local conversion.</li>
+        <li>Export to crisp <strong>PNG</strong>, quality-tuned <strong>JPG</strong>, multi-size <strong>Windows ICO</strong>, <strong>BMP</strong>, or <strong>TIFF</strong>.</li>
+        <li>Apply 1-click <strong>Smart Resize Presets</strong> (1920px, 1280px, 50%, or custom max edge) and strip private <strong>EXIF camera &amp; GPS location metadata</strong> automatically.</li>
+        <li>100% offline local processing — zero file-size caps, zero cloud upload queues.</li>
       </ul>
     </div>
+    <div class="card"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>Can DropConvert convert iPhone HEIC photos to JPG or PNG offline?</summary><p>Yes. DropConvert decodes HEIC, WebP, PNG, JPG, GIF, BMP, and TIFF locally using Windows Imaging Component codecs without uploading your photos anywhere.</p></details><details class="faq-item"><summary>Does DropConvert remove GPS location tags from photos?</summary><p>Yes. Keep Strip EXIF/GPS enabled to remove GPS coordinates, camera serials, and timestamps from every converted image.</p></details></div>
+    <div class="card"><h2>Related Offline Tools</h2><div class="rel-grid"><a class="rel-card" href="../quickrename/"><span class="rel-tag">Windows 11 · $4.99 + 7-Day Trial</span><strong>QuickRename — Batch File Renamer</strong></a><a class="rel-card" href="../offlinepdf/"><span class="rel-tag">Windows 11 · $5.99 + 7-Day Trial</span><strong>OfflinePDF — Merge &amp; Split PDF</strong></a><a class="rel-card" href="../colordrop/"><span class="rel-tag">Windows 11 · $3.99 + 7-Day Trial</span><strong>ColorDrop — Screen Color Picker</strong></a></div></div>
     <div class="card">
       <h2>Privacy &amp; Support</h2>
       <ul>
-        <li>100% offline &amp; local &mdash; zero cloud uploads, zero file limits, zero watermarks.</li>
-        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/dropconvert/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a></li>
+        <li>100% offline native desktop utility &mdash; zero cloud uploads, zero accounts, zero subscriptions, zero telemetry.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/dropconvert/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a> &middot; <a href="../">Browse all 25 SlateDesk tools</a></li>
       </ul>
     </div>
   </div>

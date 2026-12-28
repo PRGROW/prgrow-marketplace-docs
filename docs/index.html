@@ -3,227 +3,453 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>PRGROW — Windows 11 Apps &amp; Stream Deck Plugins</title>
+  <title>SlateDesk by PRGROW — 25 Offline Windows 11 Apps, Browser Extensions &amp; Stream Deck Plugins</title>
+  <meta name="description" content="25 fast, 100% offline utilities for Windows 11 (Microsoft Store with 7-day free trials), Chrome/Edge/Firefox, and Elgato Stream Deck. Zero cloud uploads, zero subscriptions, zero telemetry." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SlateDesk by PRGROW — 25 Offline Windows 11 Apps, Extensions &amp; Stream Deck Plugins" />
+  <meta property="og:description" content="Native, 100% local &amp; offline utilities across Microsoft Store (Windows 11), Chrome/Edge/Firefox, and Elgato Stream Deck. Zero subscriptions." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/og-suite.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "SlateDesk Offline Software Suite by PRGROW", "numberOfItems": 25, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OfflinePDF - Merge & Split PDF", "url": "https://prgrow.github.io/prgrow-marketplace-docs/offlinepdf/"}, {"@type": "ListItem", "position": 2, "name": "QuickRename - Batch File Renamer", "url": "https://prgrow.github.io/prgrow-marketplace-docs/quickrename/"}, {"@type": "ListItem", "position": 3, "name": "FocusDim - OLED Dimmer", "url": "https://prgrow.github.io/prgrow-marketplace-docs/focusdim/"}, {"@type": "ListItem", "position": 4, "name": "MicLock - Mic Volume Lock", "url": "https://prgrow.github.io/prgrow-marketplace-docs/miclock/"}, {"@type": "ListItem", "position": 5, "name": "StayAwake - Keep Screen Awake", "url": "https://prgrow.github.io/prgrow-marketplace-docs/stayawake/"}, {"@type": "ListItem", "position": 6, "name": "ColorDrop - Screen Color Picker", "url": "https://prgrow.github.io/prgrow-marketplace-docs/colordrop/"}, {"@type": "ListItem", "position": 7, "name": "CapsGlow - Caps Lock Indicator", "url": "https://prgrow.github.io/prgrow-marketplace-docs/capsglow/"}, {"@type": "ListItem", "position": 8, "name": "DropConvert - Image Converter", "url": "https://prgrow.github.io/prgrow-marketplace-docs/dropconvert/"}, {"@type": "ListItem", "position": 9, "name": "ClipVault - Smart Clipboard", "url": "https://prgrow.github.io/prgrow-marketplace-docs/clipvault/"}, {"@type": "ListItem", "position": 10, "name": "SnapDesk - Window Layouts", "url": "https://prgrow.github.io/prgrow-marketplace-docs/snapdesk/"}, {"@type": "ListItem", "position": 11, "name": "VitalsBar - PC Telemetry", "url": "https://prgrow.github.io/prgrow-marketplace-docs/vitalsbar/"}, {"@type": "ListItem", "position": 12, "name": "DeskSwitch - Monitor Control", "url": "https://prgrow.github.io/prgrow-marketplace-docs/deskswitch/"}, {"@type": "ListItem", "position": 13, "name": "MixTray - App Audio Mixer", "url": "https://prgrow.github.io/prgrow-marketplace-docs/mixtray/"}, {"@type": "ListItem", "position": 14, "name": "CallGuard - Mic Mute & PTT", "url": "https://prgrow.github.io/prgrow-marketplace-docs/callguard/"}]}</script>
   <style>
     :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; }
     * { box-sizing:border-box; }
     body { margin:0; background:radial-gradient(circle at 20% 0%, #102030, var(--bg) 52%); color:var(--text); font:16px/1.6 -apple-system,Segoe UI,sans-serif; }
     a { color:#60a5fa; text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .wrap { max-width:1020px; margin:0 auto; padding:48px 22px 64px; }
-    h1 { font-size:40px; margin:0 0 10px; letter-spacing:-0.4px; }
-    p.lead { color:var(--muted); margin:0 0 32px; font-size:18px; }
-    .section-title { font-size:20px; font-weight:800; margin:34px 0 14px; color:#e2e8f0; display:flex; align-items:center; gap:10px; }
+    .wrap { max-width:1080px; margin:0 auto; padding:44px 22px 72px; }
+    .hero { margin-bottom:28px; }
+    .brand-tag { display:inline-block; font-size:12px; font-weight:800; letter-spacing:0.6px; text-transform:uppercase; padding:4px 12px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-bottom:12px; }
+    h1 { font-size:44px; margin:0 0 10px; letter-spacing:-0.6px; line-height:1.1; }
+    p.lead { color:var(--muted); margin:0 0 20px; font-size:18px; max-width:860px; }
+    .trust-bar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:24px; }
+    .trust-chip { font-size:13px; font-weight:700; color:#cbd5e1; background:#101926; border:1px solid #24364e; padding:6px 12px; border-radius:10px; }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:22px; }
+    .filter-btn { background:#131b26; color:#cbd5e1; border:1px solid #2a3d55; border-radius:999px; padding:7px 15px; font-size:13.5px; font-weight:700; cursor:pointer; }
+    .filter-btn.active, .filter-btn:hover { background:#0e4a6e; color:#f8fafc; border-color:#38bdf8; }
+    .search-box { margin-left:auto; min-width:250px; background:#0b111a; color:#f8fafc; border:1px solid #2a3d55; border-radius:10px; padding:8px 14px; font-size:14px; outline:none; }
+    .search-box:focus { border-color:#38bdf8; }
+    .section-title { font-size:20px; font-weight:800; margin:34px 0 14px; color:#e2e8f0; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
     .section-title span { font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; background:#142234; color:#93c5fd; border:1px solid #2b4464; }
     .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
-    @media (max-width:720px) { .grid { grid-template-columns:1fr; } }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; }
-    .pill { display:inline-block; font-size:11.5px; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:10px; align-self:flex-start; }
+    @media (max-width:760px) { .grid { grid-template-columns:1fr; } .search-box { margin-left:0; width:100%; } h1 { font-size:34px; } }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 22px; display:flex; flex-direction:column; transition:border-color 0.15s ease; }
+    .card:hover { border-color:#3b5878; }
+    .card-top { display:flex; gap:14px; align-items:flex-start; margin-bottom:10px; }
+    .card-icon { width:52px; height:52px; border-radius:12px; border:1px solid #24364e; flex-shrink:0; }
+    .pill { display:inline-block; font-size:11px; font-weight:800; padding:2px 9px; border-radius:999px; margin-bottom:6px; align-self:flex-start; }
     .store { background:#1c1634; color:#c4b5fd; border:1px solid #a78bfa66; }
+    .ext { background:#0e2e26; color:#6ee7b7; border:1px solid #10b98166; }
     .pro { background:#102938; color:#38bdf8; border:1px solid #38bdf866; }
     .free { background:#11291e; color:#4ade80; border:1px solid #22c55e66; }
-    .card h2 { margin:0 0 8px; font-size:21px; }
-    .card p { color:var(--muted); margin:0 0 14px; font-size:14.5px; flex:1; }
-    .links { display:flex; gap:14px; flex-wrap:wrap; font-weight:700; font-size:14px; }
+    .card h2 { margin:0 0 4px; font-size:19.5px; line-height:1.25; }
+    .card p { color:var(--muted); margin:0 0 14px; font-size:14.2px; flex:1; }
+    .links { display:flex; gap:14px; flex-wrap:wrap; font-weight:700; font-size:13.8px; }
     .cta { color:#34d399; }
+    .alt-card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; margin-top:42px; overflow-x:auto; }
+    .alt-card h2 { margin:0 0 6px; font-size:22px; }
+    .alt-card p { margin:0 0 16px; color:var(--muted); font-size:14.5px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; padding:10px 12px; border-top:1px solid #202e40; }
+    th { color:#94a3b8; font-size:12px; text-transform:uppercase; letter-spacing:0.5px; border-top:0; }
+    .hidden { display:none !important; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>PRGROW Software Suite</h1>
-    <p class="lead">19 native, 100% local &amp; offline utilities across <strong>Microsoft Store (Windows 11)</strong>, <strong>Chrome &amp; Edge Add-ons</strong>, and <strong>Elgato Stream Deck</strong> &mdash; built for speed, dark-glass clarity, and zero subscriptions.</p>
+    <div class="hero">
+      <span class="brand-tag">100% Local &amp; Offline Software &middot; Zero Subscriptions</span>
+      <h1>SlateDesk by PRGROW</h1>
+      <p class="lead">25 fast, privacy-first utilities across <strong>Windows 11 (Microsoft Store)</strong>, <strong>Chrome / Edge / Firefox</strong>, and <strong>Elgato Stream Deck</strong> &mdash; built to run locally on your machine with zero cloud uploads and zero telemetry.</p>
+      <div class="trust-bar">
+        <span class="trust-chip">14 Windows 11 Apps (7-Day Free Trials)</span>
+        <span class="trust-chip">5 Cross-Browser MV3 Extensions</span>
+        <span class="trust-chip">6 Elgato Stream Deck Plugins</span>
+        <span class="trust-chip">Zero Subscriptions &middot; Zero Telemetry</span>
+      </div>
+    </div>
 
-    <div class="section-title">Windows 11 Desktop Apps <span>8 Apps &middot; Microsoft Store &middot; 7-Day Free Trials</span></div>
-    <div class="grid">
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
-        <h2>FocusDim &mdash; OLED Dimmer</h2>
-        <p>Auto-dim inactive Windows 11 monitors so your active screen pops, instant pure-black OLED blackout hotkey, idle OLED protection &amp; 1-click hide desktop icons.</p>
+    <div class="controls">
+      <button class="filter-btn active" data-filter="all">All 25 Tools</button>
+      <button class="filter-btn" data-filter="win">Windows 11 (14)</button>
+      <button class="filter-btn" data-filter="ext">Browser Extensions (5)</button>
+      <button class="filter-btn" data-filter="sd">Stream Deck (6)</button>
+      <input class="search-box" id="toolSearch" type="search" placeholder="Search tools (e.g. PDF, OLED, mic, rename)..." aria-label="Search SlateDesk tools" />
+    </div>
+
+    <div class="section-block" data-sec="win">
+      <div class="section-title">Windows 11 Desktop Apps <span>14 Apps &middot; Microsoft Store &middot; 7-Day Free Trials &middot; 7 Languages</span></div>
+      <div class="grid">
+      <div class="card" data-cat="win" data-q="offlinepdf merge &amp; split pdf ilovepdf / smallpdf merge, reorder, split page ranges, burst single pages, rotate, and scrub hidden metadata from pdfs 100% locally — never upload sensitive contracts or tax forms to random websites. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/offlinepdf-icon.png" alt="OfflinePDF" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $5.99 + 7-DAY TRIAL</span>
+            <h2>OfflinePDF &mdash; Merge &amp; Split PDF</h2>
+          </div>
+        </div>
+        <p>Merge, reorder, split page ranges, burst single pages, rotate, and scrub hidden metadata from PDFs 100% locally — never upload sensitive contracts or tax forms to random websites.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9P0R8L41L504">Microsoft Store &rarr;</a>
+          <a href="offlinepdf/">Demo &amp; FAQ</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/offlinepdf/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="win" data-q="quickrename batch file renamer bulk rename utility rename hundreds of photos, invoices, pdfs, or downloads in seconds with live before-and-after preview, regex find &amp; replace, smart padded numbering, collision guard, and 1-click undo. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/quickrename-icon.png" alt="QuickRename" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+            <h2>QuickRename &mdash; Batch File Renamer</h2>
+          </div>
+        </div>
+        <p>Rename hundreds of photos, invoices, PDFs, or downloads in seconds with live before-and-after preview, Regex Find & Replace, smart padded numbering, collision guard, and 1-click Undo.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9P46XQTW2V15">Microsoft Store &rarr;</a>
+          <a href="quickrename/">Demo &amp; FAQ</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/quickrename/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="win" data-q="focusdim oled dimmer monitorian / oled burn-in automatically dim inactive windows 11 monitors so your active screen pops, protect oled panels with instant pure-black blackout, and hide desktop icons in 1 click. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/focusdim-icon.png" alt="FocusDim" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+            <h2>FocusDim &mdash; OLED Dimmer</h2>
+          </div>
+        </div>
+        <p>Automatically dim inactive Windows 11 monitors so your active screen pops, protect OLED panels with instant pure-black blackout, and hide desktop icons in 1 click.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9NGST8HSHSNR">Microsoft Store &rarr;</a>
-          <a href="focusdim/">Demo &amp; Guide</a>
+          <a href="focusdim/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/focusdim/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
-        <h2>DropConvert &mdash; Image Converter</h2>
-        <p>Offline drag-and-drop Windows 11 batch image converter (HEIC/WebP/PNG/JPG/GIF/TIFF &rarr; PNG/JPG/ICO/BMP/TIFF), smart resize presets &amp; EXIF/GPS stripper.</p>
+      <div class="card" data-cat="win" data-q="miclock mic volume lock equalizer apo (anti-agc) stop video call apps, browsers, and games from hijacking your windows 11 microphone volume — snaps automatic gain drift back in under 260ms and pins your default mic &amp; speaker. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/miclock-icon.png" alt="MicLock" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+            <h2>MicLock &mdash; Mic Volume Lock</h2>
+          </div>
+        </div>
+        <p>Stop video call apps, browsers, and games from hijacking your Windows 11 microphone volume — snaps automatic gain drift back in under 260ms and pins your default mic & speaker.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9MTL9VGGFCB4">Microsoft Store &rarr;</a>
+          <a href="miclock/">Demo &amp; FAQ</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/miclock/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="win" data-q="stayawake keep screen awake caffeine / mouse jiggler keep your windows 11 screen and pc awake cleanly with 1-click countdown timers, app-triggered auto-awake, and laptop battery safety — zero fake mouse jiggling. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/stayawake-icon.png" alt="StayAwake" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $3.99 + 7-DAY TRIAL</span>
+            <h2>StayAwake &mdash; Keep Screen Awake</h2>
+          </div>
+        </div>
+        <p>Keep your Windows 11 screen and PC awake cleanly with 1-click countdown timers, app-triggered auto-awake, and laptop battery safety — zero fake mouse jiggling.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9P8Q2PK06VT6">Microsoft Store &rarr;</a>
+          <a href="stayawake/">Demo &amp; FAQ</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/stayawake/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="win" data-q="colordrop screen color picker instant eyedropper / colorzilla sample any pixel on any monitor in under a second with a zoomed 13×13 pixel loupe, global ctrl+alt+c hotkey, instant hex/rgb/hsl/css copy, auto shade palette, and wcag 2.1 contrast checker. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/colordrop-icon.png" alt="ColorDrop" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $3.99 + 7-DAY TRIAL</span>
+            <h2>ColorDrop &mdash; Screen Color Picker</h2>
+          </div>
+        </div>
+        <p>Sample any pixel on any monitor in under a second with a zoomed 13×13 pixel loupe, global Ctrl+Alt+C hotkey, instant HEX/RGB/HSL/CSS copy, auto shade palette, and WCAG 2.1 contrast checker.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9N6C1G5SQTTZ">Microsoft Store &rarr;</a>
+          <a href="colordrop/">Demo &amp; FAQ</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/colordrop/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="win" data-q="capsglow caps lock indicator traystatus crisp dark-glass, click-through windows 11 on-screen indicator pill for caps lock, num lock, scroll lock, and keyboard layout switches — built for 60%/65% keyboards and led-less laptops. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/capsglow-icon.png" alt="CapsGlow" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $3.99 + 7-DAY TRIAL</span>
+            <h2>CapsGlow &mdash; Caps Lock Indicator</h2>
+          </div>
+        </div>
+        <p>Crisp dark-glass, click-through Windows 11 on-screen indicator pill for Caps Lock, Num Lock, Scroll Lock, and keyboard layout switches — built for 60%/65% keyboards and LED-less laptops.</p>
+        <div class="links">
+          <a class="cta" href="https://apps.microsoft.com/detail/9MSP9GWLVH20">Microsoft Store &rarr;</a>
+          <a href="capsglow/">Demo &amp; FAQ</a>
+          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/capsglow/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="win" data-q="dropconvert image converter xnconvert / cloudconvert offline drag-and-drop windows 11 batch image converter (heic/webp/png/jpg/gif/tiff &amp;rarr; png/jpg/ico/bmp/tiff) with smart resize presets and automatic exif/gps privacy stripping. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/dropconvert-icon.png" alt="DropConvert" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+            <h2>DropConvert &mdash; Image Converter</h2>
+          </div>
+        </div>
+        <p>Offline drag-and-drop Windows 11 batch image converter (HEIC/WebP/PNG/JPG/GIF/TIFF &rarr; PNG/JPG/ICO/BMP/TIFF) with smart resize presets and automatic EXIF/GPS privacy stripping.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9P568DTZVN44">Microsoft Store &rarr;</a>
-          <a href="dropconvert/">Demo &amp; Guide</a>
+          <a href="dropconvert/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/dropconvert/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
-        <h2>ClipVault &mdash; Smart Clipboard</h2>
-        <p>Persistent searchable Windows 11 clipboard history manager surviving reboots, pinned snippets vault, 1-click Plain-Text Paste &amp; Privacy Pause mode.</p>
+      <div class="card" data-cat="win" data-q="clipvault smart clipboard ditto clipboard manager persistent searchable windows 11 clipboard history manager that survives reboots, with a pinned snippet vault, instant plain-text paste, and 1-click privacy pause mode. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/clipvault-icon.png" alt="ClipVault" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+            <h2>ClipVault &mdash; Smart Clipboard</h2>
+          </div>
+        </div>
+        <p>Persistent searchable Windows 11 clipboard history manager that survives reboots, with a pinned snippet vault, instant Plain-Text Paste, and 1-click Privacy Pause mode.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9PL4HBX3N2DS">Microsoft Store &rarr;</a>
-          <a href="clipvault/">Demo &amp; Guide</a>
+          <a href="clipvault/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/clipvault/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $5.99 + 7-DAY TRIAL</span>
-        <h2>SnapDesk &mdash; Window Layouts</h2>
-        <p>1-click multi-monitor Windows 11 workspace saver &amp; restorer with global hotkeys, 8 Quick-Snap zones &amp; automatic monitor-wake restore.</p>
+      <div class="card" data-cat="win" data-q="snapdesk window layouts fancyzones / displayfusion 1-click multi-monitor windows 11 workspace saver &amp;amp; restorer with global hotkeys, 8 quick-snap zones, and automatic recovery when displayport monitors wake from sleep. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/snapdesk-icon.png" alt="SnapDesk" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $5.99 + 7-DAY TRIAL</span>
+            <h2>SnapDesk &mdash; Window Layouts</h2>
+          </div>
+        </div>
+        <p>1-click multi-monitor Windows 11 workspace saver &amp; restorer with global hotkeys, 8 Quick-Snap zones, and automatic recovery when DisplayPort monitors wake from sleep.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9PL528BFP8P8">Microsoft Store &rarr;</a>
-          <a href="snapdesk/">Demo &amp; Guide</a>
+          <a href="snapdesk/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/snapdesk/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
-        <h2>VitalsBar &mdash; PC Telemetry</h2>
-        <p>Featherweight dark-glass floating PC telemetry &amp; game ping pill with expandable 6-card live sparklines &amp; click-through overlay &mdash; zero HWiNFO.</p>
+      <div class="card" data-cat="win" data-q="vitalsbar pc telemetry msi afterburner / hwinfo overlay featherweight dark-glass floating pc telemetry &amp;amp; game ping pill with expandable 6-card live sparklines and click-through overlay mode — zero hwinfo or rivatuner required. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/vitalsbar-icon.png" alt="VitalsBar" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+            <h2>VitalsBar &mdash; PC Telemetry</h2>
+          </div>
+        </div>
+        <p>Featherweight dark-glass floating PC telemetry &amp; game ping pill with expandable 6-card live sparklines and click-through overlay mode — zero HWiNFO or RivaTuner required.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9P9H8KMMK42D">Microsoft Store &rarr;</a>
-          <a href="vitalsbar/">Demo &amp; Guide</a>
+          <a href="vitalsbar/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsbar/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $5.99 + 7-DAY TRIAL</span>
-        <h2>DeskSwitch &mdash; Monitor Control</h2>
-        <p>Native Windows 11 tray DDC/CI monitor input switcher (DP / HDMI / USB-C), hardware brightness sliders, Capture Current Input &amp; Work/Gaming hotkeys.</p>
+      <div class="card" data-cat="win" data-q="deskswitch monitor control controlmymonitor / twinkle tray native windows 11 tray ddc/ci monitor input switcher (displayport / hdmi / usb-c), hardware brightness sliders, capture current input, and 1-click work/gaming hotkeys. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/deskswitch-icon.png" alt="DeskSwitch" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $5.99 + 7-DAY TRIAL</span>
+            <h2>DeskSwitch &mdash; Monitor Control</h2>
+          </div>
+        </div>
+        <p>Native Windows 11 tray DDC/CI monitor input switcher (DisplayPort / HDMI / USB-C), hardware brightness sliders, Capture Current Input, and 1-click Work/Gaming hotkeys.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9NCNRLML69RH">Microsoft Store &rarr;</a>
-          <a href="deskswitch/">Demo &amp; Guide</a>
+          <a href="deskswitch/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
-        <h2>MixTray &mdash; App Audio Mixer</h2>
-        <p>Native Windows 11 system-tray per-app audio mixer, active-game volume hotkeys &amp; 1-click Headset &harr; Speakers output switching.</p>
+      <div class="card" data-cat="win" data-q="mixtray app audio mixer eartrumpet native windows 11 system-tray per-app audio mixer, active-game volume hotkeys, and 1-click headset &amp;harr; speakers output switching without digging into windows sound settings. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/mixtray-icon.png" alt="MixTray" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $4.99 + 7-DAY TRIAL</span>
+            <h2>MixTray &mdash; App Audio Mixer</h2>
+          </div>
+        </div>
+        <p>Native Windows 11 system-tray per-app audio mixer, active-game volume hotkeys, and 1-click Headset &harr; Speakers output switching without digging into Windows Sound Settings.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9P7XMHKQFT7Q">Microsoft Store &rarr;</a>
-          <a href="mixtray/">Demo &amp; Guide</a>
+          <a href="mixtray/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixtray/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill store">WINDOWS 11 &middot; $3.99 + 7-DAY TRIAL</span>
-        <h2>CallGuard &mdash; Mic Mute &amp; PTT</h2>
-        <p>Universal Windows 11 OS hardware mic mute, global Push-to-Talk, and floating red/green ON AIR meeting indicator across 6 call apps.</p>
+      <div class="card" data-cat="win" data-q="callguard mic mute &amp; ptt micmute / mutify universal windows 11 os hardware mic mute, global push-to-talk, and floating red/green on air meeting indicator across teams, zoom, google meet, webex, slack, and discord. windows">
+        <div class="card-top">
+          <img class="card-icon" src="media/callguard-icon.png" alt="CallGuard" loading="lazy" />
+          <div>
+            <span class="pill store">WINDOWS 11 &middot; $3.99 + 7-DAY TRIAL</span>
+            <h2>CallGuard &mdash; Mic Mute &amp; PTT</h2>
+          </div>
+        </div>
+        <p>Universal Windows 11 OS hardware mic mute, global Push-to-Talk, and floating red/green ON AIR meeting indicator across Teams, Zoom, Google Meet, Webex, Slack, and Discord.</p>
         <div class="links">
           <a class="cta" href="https://apps.microsoft.com/detail/9NP6P936WCJT">Microsoft Store &rarr;</a>
-          <a href="callguard/">Demo &amp; Guide</a>
+          <a href="callguard/">Demo &amp; FAQ</a>
           <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/callguard/PRIVACY.md">Privacy</a>
         </div>
       </div>
+      </div>
     </div>
 
-    <div class="section-title">Elgato Stream Deck Plugins <span>SDK v3 &middot; Free &amp; Pro</span></div>
-    <div class="grid">
-      <div class="card">
-        <span class="pill pro">PRO &middot; WIN &amp; MACOS</span>
-        <h2>OfficeDeck Pro</h2>
-        <p>Auto-switching Microsoft 365 &amp; Excel power-user suite across desktop apps and web tabs for Excel, Word, PowerPoint, Outlook &amp; OneNote.</p>
+    <div class="section-block" data-sec="ext">
+      <div class="section-title">Browser Extensions <span>5 Extensions &middot; Chrome, Edge &amp; Firefox &middot; 100% Offline MV3</span></div>
+      <div class="grid">
+      <div class="card" data-cat="ext" data-q="tablesnap clean table to sheets &amp; csv instant data scraper detect any webpage html table or aria data grid in 1 click, strip messy footnotes &amp;amp; hidden newlines, and paste cleanly into google sheets / excel or export csv, json &amp;amp; markdown. chrome edge firefox extension">
+        <span class="pill ext">FREE + PRO $7.99 LIFETIME</span>
+        <h2>TableSnap &mdash; Clean Table to Sheets &amp; CSV</h2>
+        <p>Detect any webpage HTML table or ARIA data grid in 1 click, strip messy footnotes &amp; hidden newlines, and paste cleanly into Google Sheets / Excel or export CSV, JSON &amp; Markdown.</p>
         <div class="links">
-          <a href="officedeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/officedeck-pro/PRIVACY.md">Privacy Policy</a>
+          <a class="cta" href="https://chromewebstore.google.com/detail/mjjnecmplgdahobjeiflmhmkeaboedim">Chrome &rarr;</a> <a class="cta" href="https://microsoftedge.microsoft.com/addons/detail/lngpicbhehhnalelknpbkhajpnpbaiap">Edge &rarr;</a> <a class="cta" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-tablesnap/">Firefox &rarr;</a> <a href="tablesnap/">Guide</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/tablesnap/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill pro">PRO &middot; WINDOWS</span>
-        <h2>MixDeck Pro</h2>
-        <p>Zero-bloat per-app Windows audio mixer, Active-Window Auto-Volume dial, and 1-tap Headset &harr; Speakers output switcher.</p>
+      <div class="card" data-cat="ext" data-q="redactshot screenshot &amp; blur redactor sharex / blur web pii 1-click browser tab screenshot with instant local auto-blur for emails, dollar figures, phone numbers &amp;amp; api keys, plus drag-to-pixelate and solid redaction bars. chrome edge firefox extension">
+        <span class="pill ext">FREE + PRO $9.99 LIFETIME</span>
+        <h2>RedactShot &mdash; Screenshot &amp; Blur Redactor</h2>
+        <p>1-click browser tab screenshot with instant local auto-blur for emails, dollar figures, phone numbers &amp; API keys, plus drag-to-pixelate and solid redaction bars.</p>
         <div class="links">
-          <a href="mixdeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixdeck-pro/PRIVACY.md">Privacy Policy</a>
+          <a class="cta" href="https://chromewebstore.google.com/detail/needgbikkjhooggmlookdkpmppnmjlhj">Chrome &rarr;</a> <a class="cta" href="https://microsoftedge.microsoft.com/addons/detail/nanafelfkomfgkamhocnijaikbllhnkk">Edge &rarr;</a> <a class="cta" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-redactshot/">Firefox &rarr;</a> <a href="redactshot/">Guide</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/redactshot/PRIVACY.md">Privacy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill pro">PRO &middot; WINDOWS</span>
-        <h2>DeskSwitch Pro</h2>
+      <div class="card" data-cat="ext" data-q="tabvault offline tab &amp; session manager onetab / workona instant fuzzy tab search across all windows, 1-click workspace saving &amp;amp; restoring, duplicate tab cleaner, json backup, and automatic 30-minute crash snapshots — 100% offline. chrome edge firefox extension">
+        <span class="pill ext">FREE + PRO $6.99 LIFETIME</span>
+        <h2>TabVault &mdash; Offline Tab &amp; Session Manager</h2>
+        <p>Instant fuzzy tab search across all windows, 1-click workspace saving &amp; restoring, duplicate tab cleaner, JSON backup, and automatic 30-minute crash snapshots — 100% offline.</p>
+        <div class="links">
+          <a class="cta" href="https://microsoftedge.microsoft.com/addons/detail/ahpenkboegfgnidhaclloeechpaphdap">Edge &rarr;</a> <a class="cta" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-tabvault/">Firefox &rarr;</a> <a href="tabvault/">Guide</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/tabvault/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="ext" data-q="clipreply offline text expander text blaze / magical type short triggers like &lt;code&gt;;intro&lt;/code&gt; or &lt;code&gt;;followup&lt;/code&gt; in gmail, slack, crms, and web forms to expand reusable templates with live &lt;code&gt;{{date}}&lt;/code&gt; tokens — zero cloud keylogging. chrome edge firefox extension">
+        <span class="pill ext">FREE + PRO $9.99 LIFETIME</span>
+        <h2>ClipReply &mdash; Offline Text Expander</h2>
+        <p>Type short triggers like <code>;intro</code> or <code>;followup</code> in Gmail, Slack, CRMs, and web forms to expand reusable templates with live <code>{{date}}</code> tokens — zero cloud keylogging.</p>
+        <div class="links">
+          <a class="cta" href="https://microsoftedge.microsoft.com/addons/detail/fcldpeagkeakebeoioianfijfnlnfgnn">Edge &rarr;</a> <a class="cta" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-clipreply/">Firefox &rarr;</a> <a href="clipreply/">Guide</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/clipreply/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="ext" data-q="deallens real estate deal calculator biggerpockets calculator side-panel real estate investment analyzer calculating monthly cash flow, cap rate, cash-on-cash roi &amp;amp; dscr directly alongside property listings with 1-click scan and csv/markdown reports. chrome edge firefox extension">
+        <span class="pill ext">FREE + PRO $14.99 LIFETIME</span>
+        <h2>DealLens &mdash; Real Estate Deal Calculator</h2>
+        <p>Side-panel real estate investment analyzer calculating monthly Cash Flow, Cap Rate, Cash-on-Cash ROI &amp; DSCR directly alongside property listings with 1-click scan and CSV/Markdown reports.</p>
+        <div class="links">
+          <a class="cta" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-deallens/">Firefox &rarr;</a> <a href="deallens/">Guide</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deallens/PRIVACY.md">Privacy</a>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <div class="section-block" data-sec="sd">
+      <div class="section-title">Elgato Stream Deck Plugins <span>6 Plugins &middot; SDK v3 &middot; Free &amp; Pro</span></div>
+      <div class="grid">
+      <div class="card" data-cat="sd" data-q="calldeck universal meeting mute &amp; ptt universal elgato stream deck meeting controller with real os hardware mic mute led sync across all active microphones, push-to-talk, stream deck + dials &amp;amp; on air timer across 6 call apps. elgato stream deck">
+        <span class="pill free">FREE · OPEN SOURCE · WIN &amp; MACOS</span>
+        <h2>CallDeck &mdash; Universal Meeting Mute &amp; PTT</h2>
+        <p>Universal Elgato Stream Deck meeting controller with real OS hardware mic mute LED sync across ALL active microphones, Push-to-Talk, Stream Deck + dials &amp; ON AIR timer across 6 call apps.</p>
+        <div class="links">
+          <a class="cta" href="https://github.com/PRGROW/calldeck/releases/latest">GitHub Release &rarr;</a> <a href="calldeck/">Overview</a> <a href="https://prgrow.github.io/calldeck/">Interactive Demo</a>
+        </div>
+      </div>
+      <div class="card" data-cat="sd" data-q="workspacedeck google workspace auto-switcher zero-extension auto-switching google workspace stream deck plugin — flips pages automatically across google sheets, docs, slides, gmail, calendar, drive &amp;amp; meet. elgato stream deck">
+        <span class="pill free">FREE · OPEN SOURCE · WIN &amp; MACOS</span>
+        <h2>WorkspaceDeck &mdash; Google Workspace Auto-Switcher</h2>
+        <p>Zero-extension auto-switching Google Workspace Stream Deck plugin — flips pages automatically across Google Sheets, Docs, Slides, Gmail, Calendar, Drive &amp; Meet.</p>
+        <div class="links">
+          <a class="cta" href="https://github.com/PRGROW/workspacedeck/releases/latest">GitHub Release &rarr;</a> <a href="workspacedeck/">Overview</a> <a href="https://github.com/PRGROW/workspacedeck">GitHub Docs</a>
+        </div>
+      </div>
+      <div class="card" data-cat="sd" data-q="mixdeck pro per-app windows audio mixer zero-bloat per-app windows audio mixer, active-window auto-volume dial, and 1-tap headset &amp;harr; speakers switcher — no wave link or voicemeeter required. elgato stream deck">
+        <span class="pill pro">PRO · STREAM DECK · WINDOWS</span>
+        <h2>MixDeck Pro &mdash; Per-App Windows Audio Mixer</h2>
+        <p>Zero-bloat per-app Windows audio mixer, Active-Window Auto-Volume dial, and 1-tap Headset &harr; Speakers switcher — no Wave Link or VoiceMeeter required.</p>
+        <div class="links">
+          <a href="mixdeck-pro/">Setup Guide &amp; FAQ &rarr;</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/mixdeck-pro/PRIVACY.md">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="card" data-cat="sd" data-q="deskswitch pro ddc/ci monitor input switcher 1-tap ddc/ci monitor input switcher (displayport, hdmi, usb-c), work &amp;harr; gaming desk scenes, capture current input, and brightness dials. elgato stream deck">
+        <span class="pill pro">PRO · STREAM DECK · WINDOWS</span>
+        <h2>DeskSwitch Pro &mdash; DDC/CI Monitor Input Switcher</h2>
         <p>1-tap DDC/CI monitor input switcher (DisplayPort, HDMI, USB-C), Work &harr; Gaming Desk Scenes, Capture Current Input, and brightness dials.</p>
         <div class="links">
-          <a href="deskswitch-pro/">Setup Guide &amp; DDC/CI FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch-pro/PRIVACY.md">Privacy Policy</a>
+          <a href="deskswitch-pro/">Setup Guide &amp; FAQ &rarr;</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deskswitch-pro/PRIVACY.md">Privacy Policy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill pro">PRO &middot; WINDOWS</span>
-        <h2>VitalsDeck Pro</h2>
+      <div class="card" data-cat="sd" data-q="vitalsdeck pro pc telemetry &amp; ping gauges zero-hwinfo native windows pc telemetry &amp;amp; network pulse gauges with live sparklines, nvidia nvml gpu temp/load, ping alerts &amp;amp; touchstrip dials. elgato stream deck">
+        <span class="pill pro">PRO · STREAM DECK · WINDOWS</span>
+        <h2>VitalsDeck Pro &mdash; PC Telemetry &amp; Ping Gauges</h2>
         <p>Zero-HWiNFO native Windows PC telemetry &amp; network pulse gauges with live sparklines, NVIDIA NVML GPU temp/load, ping alerts &amp; touchstrip dials.</p>
         <div class="links">
-          <a href="vitalsdeck-pro/">Setup Guide &amp; FAQ &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsdeck-pro/PRIVACY.md">Privacy Policy</a>
+          <a href="vitalsdeck-pro/">Setup Guide &amp; FAQ &rarr;</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/vitalsdeck-pro/PRIVACY.md">Privacy Policy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill free">FREE &middot; WIN &amp; MACOS</span>
-        <h2>CallDeck</h2>
-        <p>Universal meeting controller with real OS hardware mic mute LED sync, Push-to-Talk, Stream Deck + rotary dials &amp; ON AIR timer across 6 call apps.</p>
+      <div class="card" data-cat="sd" data-q="officedeck pro microsoft 365 &amp; excel suite auto-switching microsoft 365 &amp;amp; excel power-user suite across desktop apps and web tabs for excel, word, powerpoint, outlook &amp;amp; onenote. elgato stream deck">
+        <span class="pill pro">PRO · STREAM DECK · WIN &amp; MACOS</span>
+        <h2>OfficeDeck Pro &mdash; Microsoft 365 &amp; Excel Suite</h2>
+        <p>Auto-switching Microsoft 365 &amp; Excel power-user suite across desktop apps and web tabs for Excel, Word, PowerPoint, Outlook &amp; OneNote.</p>
         <div class="links">
-          <a href="https://prgrow.github.io/calldeck/">Interactive Demo &rarr;</a>
-          <a href="https://github.com/PRGROW/calldeck">GitHub</a>
+          <a href="officedeck-pro/">Setup Guide &amp; FAQ &rarr;</a> <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/officedeck-pro/PRIVACY.md">Privacy Policy</a>
         </div>
       </div>
-      <div class="card">
-        <span class="pill free">FREE &middot; WIN &amp; MACOS</span>
-        <h2>WorkspaceDeck</h2>
-        <p>Zero-extension auto-switching Google Workspace plugin &mdash; flips automatically across Sheets, Docs, Slides, Gmail, Calendar, Drive &amp; Meet.</p>
-        <div class="links">
-          <a href="https://github.com/PRGROW/workspacedeck">Docs &amp; GitHub &rarr;</a>
-        </div>
       </div>
     </div>
 
-    <div class="section-title">Chrome &amp; Microsoft Edge Extensions <span>Manifest V3 &middot; 100% Offline</span></div>
-    <div class="grid">
-      <div class="card">
-        <span class="pill store">CHROME &amp; EDGE &middot; MV3</span>
-        <h2>RedactShot &mdash; Screenshot &amp; Blur</h2>
-        <p>1-click tab capture with instant local auto-blur for emails, dollar figures, phones &amp; API keys, plus drag-to-pixelate and solid redaction.</p>
-        <div class="links">
-          <a href="redactshot/">Setup Guide &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/redactshot/PRIVACY.md">Privacy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill store">CHROME &amp; EDGE &middot; MV3</span>
-        <h2>TabVault &mdash; Offline Tab Manager</h2>
-        <p>Instant fuzzy tab search across windows, 1-click workspace saving, duplicate tab cleaner, JSON backup &amp; 30-min crash snapshots.</p>
-        <div class="links">
-          <a href="tabvault/">Setup Guide &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/tabvault/PRIVACY.md">Privacy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill store">CHROME &amp; EDGE &middot; MV3</span>
-        <h2>TableSnap &mdash; Table to Sheets &amp; CSV</h2>
-        <p>Auto-highlights HTML tables &amp; ARIA grids, strips footnotes &amp; newlines, and exports cleanly to Google Sheets, Excel, CSV, JSON &amp; Markdown.</p>
-        <div class="links">
-          <a href="tablesnap/">Setup Guide &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/tablesnap/PRIVACY.md">Privacy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill store">CHROME &amp; EDGE &middot; MV3 &middot; PRO $9.99</span>
-        <h2>ClipReply &mdash; Offline Text Expander</h2>
-        <p>Type short triggers like <code>;intro</code> or <code>;followup</code> in Gmail, Slack &amp; web forms to expand reusable templates with live <code>{{date}}</code> tokens &mdash; zero cloud keylogging.</p>
-        <div class="links">
-          <a href="clipreply/">Setup Guide &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/clipreply/PRIVACY.md">Privacy</a>
-        </div>
-      </div>
-      <div class="card">
-        <span class="pill store">CHROME &amp; EDGE &middot; MV3 &middot; PRO $14.99</span>
-        <h2>DealLens &mdash; Real Estate Calculator</h2>
-        <p>Side-panel Cash Flow, Cap Rate, Cash-on-Cash ROI &amp; DSCR analyzer with 1-click listing scan, saved deal comparison &amp; CSV/Markdown reports.</p>
-        <div class="links">
-          <a href="deallens/">Setup Guide &rarr;</a>
-          <a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deallens/PRIVACY.md">Privacy</a>
-        </div>
-      </div>
+    <div class="alt-card">
+      <h2>Looking for an Offline Alternative?</h2>
+      <p>Replace cloud-upload websites, subscription bloat, and noisy background utilities with lightweight native SlateDesk tools that keep your files and data strictly on your computer.</p>
+      <table>
+        <thead><tr><th>Popular Tool / Problem</th><th>Offline SlateDesk Alternative</th><th>Why Switch</th></tr></thead>
+        <tbody>
+      <tr><td>iLovePDF / Smallpdf</td><td><a href="offlinepdf/"><strong>OfflinePDF &rarr;</strong></a></td><td>Merge, split, rotate &amp; scrub PDFs 100% locally — zero cloud uploads</td></tr>
+      <tr><td>Bulk Rename Utility</td><td><a href="quickrename/"><strong>QuickRename &rarr;</strong></a></td><td>Modern dark-glass batch file renamer with Regex, live preview &amp; 1-Click Undo</td></tr>
+      <tr><td>Monitorian / OLED Burn-In</td><td><a href="focusdim/"><strong>FocusDim &rarr;</strong></a></td><td>Auto-dim inactive monitors + instant pure-black OLED blackout hotkey</td></tr>
+      <tr><td>Equalizer APO (Anti-AGC)</td><td><a href="miclock/"><strong>MicLock &rarr;</strong></a></td><td>Snap Discord/Teams/game mic gain drift back in &lt;260ms + pin default audio</td></tr>
+      <tr><td>Caffeine / Mouse Jiggler</td><td><a href="stayawake/"><strong>StayAwake &rarr;</strong></a></td><td>Native Windows power assertions with countdown timers, app triggers &amp; battery guard</td></tr>
+      <tr><td>Instant Eyedropper / ColorZilla</td><td><a href="colordrop/"><strong>ColorDrop &rarr;</strong></a></td><td>Zoomed 13x13 pixel loupe, Ctrl+Alt+C hotkey, auto HEX/RGB/HSL &amp; WCAG contrast</td></tr>
+      <tr><td>TrayStatus</td><td><a href="capsglow/"><strong>CapsGlow &rarr;</strong></a></td><td>Hookless click-through Caps/Num/Scroll Lock &amp; keyboard language OSD pill</td></tr>
+      <tr><td>XnConvert / CloudConvert</td><td><a href="dropconvert/"><strong>DropConvert &rarr;</strong></a></td><td>Offline HEIC/WebP/PNG/JPG/ICO batch image converter &amp; EXIF/GPS scrubber</td></tr>
+      <tr><td>Ditto Clipboard</td><td><a href="clipvault/"><strong>ClipVault &rarr;</strong></a></td><td>Reboot-persistent searchable Windows 11 clipboard history &amp; Plain-Text Paste</td></tr>
+      <tr><td>FancyZones / DisplayFusion</td><td><a href="snapdesk/"><strong>SnapDesk &rarr;</strong></a></td><td>1-click multi-monitor layout saver, 8 Quick-Snap zones &amp; DP-wake restore</td></tr>
+      <tr><td>Text Blaze / Magical</td><td><a href="clipreply/"><strong>ClipReply &rarr;</strong></a></td><td>100% offline browser text expander with live {{date}} tokens — zero cloud logging</td></tr>
+      <tr><td>OneTab / Workona</td><td><a href="tabvault/"><strong>TabVault &rarr;</strong></a></td><td>Offline fuzzy tab search, saved workspaces &amp; 30-min local crash snapshots</td></tr>
+      <tr><td>Instant Data Scraper</td><td><a href="tablesnap/"><strong>TableSnap &rarr;</strong></a></td><td>1-click clean HTML/ARIA table copy to Google Sheets, Excel, CSV &amp; Markdown</td></tr>
+      <tr><td>ShareX / Cloud Screenshot Blur</td><td><a href="redactshot/"><strong>RedactShot &rarr;</strong></a></td><td>1-click local tab capture with automatic PII blur for emails, phones &amp; API keys</td></tr>
+        </tbody>
+      </table>
     </div>
 
     <p style="margin-top:36px;color:var(--muted);font-size:14px;">Explore <a href="https://github.com/PRGROW">github.com/PRGROW</a> or open a support ticket anytime at <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">PRGROW Support Issues</a>.</p>
   </div>
+  <script>
+    (function() {
+      var activeCat = 'all';
+      var btns = document.querySelectorAll('.filter-btn');
+      var search = document.getElementById('toolSearch');
+      var cards = document.querySelectorAll('.card');
+      var secs = document.querySelectorAll('.section-block');
+      function apply() {
+        var q = (search.value || '').trim().toLowerCase();
+        cards.forEach(function(c) {
+          var catOk = activeCat === 'all' || c.dataset.cat === activeCat;
+          var qOk = !q || (c.dataset.q || '').indexOf(q) !== -1;
+          c.classList.toggle('hidden', !(catOk && qOk));
+        });
+        secs.forEach(function(s) {
+          var any = s.querySelectorAll('.card:not(.hidden)').length > 0;
+          s.classList.toggle('hidden', !any);
+        });
+      }
+      btns.forEach(function(b) {
+        b.addEventListener('click', function() {
+          btns.forEach(function(x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          activeCat = b.dataset.filter;
+          apply();
+        });
+      });
+      search.addEventListener('input', apply);
+    })();
+  </script>
 </body>
 </html>

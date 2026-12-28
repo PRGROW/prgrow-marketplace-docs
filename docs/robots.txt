@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prgrow.github.io/prgrow-marketplace-docs/sitemap.xml

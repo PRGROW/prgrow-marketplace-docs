@@ -3,42 +3,77 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>TabVault — Chrome &amp; Edge Setup Guide &amp; Privacy</title>
+  <title>TabVault — Offline Browser Tab &amp; Session Manager (Edge &amp; Firefox)</title>
+  <meta name="description" content="Fuzzy search open tabs across windows, save and restore tab workspaces in 1 click, deduplicate tabs, and keep 30-min crash snapshots 100% offline." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/tabvault/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="TabVault — Offline Browser Tab &amp; Session Manager (Edge &amp; Firefox)" />
+  <meta property="og:description" content="Fuzzy search open tabs across windows, save and restore tab workspaces in 1 click, deduplicate tabs, and keep 30-min crash snapshots 100% offline." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/tabvault/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/og-suite.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TabVault - Offline Tab & Session Manager", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Microsoft Edge, Firefox", "url": "https://prgrow.github.io/prgrow-marketplace-docs/tabvault/", "downloadUrl": "https://microsoftedge.microsoft.com/addons/detail/ahpenkboegfgnidhaclloeechpaphdap", "description": "Fuzzy search open tabs across windows, save and restore tab workspaces in 1 click, deduplicate tabs, and keep 30-min crash snapshots 100% offline.", "publisher": {"@type": "Organization", "name": "PRGROW / SlateDesk", "url": "https://prgrow.github.io/prgrow-marketplace-docs/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://microsoftedge.microsoft.com/addons/detail/ahpenkboegfgnidhaclloeechpaphdap"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is TabVault different from Workona or cloud tab managers?", "acceptedAnswer": {"@type": "Answer", "text": "TabVault requires no account and never sends your browsing history or open URLs to external servers — every workspace and snapshot stays local with instant JSON backup."}}, {"@type": "Question", "name": "Where is TabVault available?", "acceptedAnswer": {"@type": "Answer", "text": "TabVault is live on Microsoft Edge Add-ons and Firefox Add-ons today (Chrome Web Store rollout queued)."}}]}</script>
   <style>
-    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; }
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#a78bfa; }
     * { box-sizing:border-box; }
-    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 50%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 52%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
     a { color:var(--accent); text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .wrap { max-width:900px; margin:0 auto; padding:40px 22px 64px; }
+    .wrap { max-width:920px; margin:0 auto; padding:38px 22px 68px; }
     .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
-    h1 { font-size:40px; margin:0 0 10px; }
-    .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+    .hero-head { display:flex; align-items:center; gap:18px; margin-bottom:12px; }
+    .app-icon { width:64px; height:64px; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+    h1 { font-size:38px; margin:0; line-height:1.15; letter-spacing:-0.4px; }
+    .sub-pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-top:6px; }
+    .lead { color:var(--muted); font-size:18px; margin:12px 0 22px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px; }
+    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; font-size:15px; }
+    .cta-btn:hover { text-decoration:none; opacity:0.92; }
+    .cta-sec { display:inline-block; background:#182334; color:#e2e8f0; border:1px solid #334155; font-weight:700; padding:10px 18px; border-radius:10px; font-size:14.5px; }
+    .cta-sec:hover { text-decoration:none; border-color:var(--accent); }
+    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
     h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
     ul { margin:0; padding-left:20px; color:#cbd5e1; }
     li { margin-bottom:8px; }
     code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
-  </style>
+    .faq-item { border-top:1px solid #223044; padding:12px 0; }
+    .faq-item:first-of-type { border-top:0; padding-top:4px; }
+    .faq-item summary { cursor:pointer; font-weight:700; color:#f8fafc; font-size:15.5px; }
+    .faq-item p { margin:8px 0 0; color:#cbd5e1; font-size:14.5px; }
+    .rel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media (max-width:720px) { .rel-grid { grid-template-columns:1fr; } h1 { font-size:30px; } }
+    .rel-card { background:#0e1520; border:1px solid #24364e; border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; color:#f1f5f9; }
+    .rel-card:hover { border-color:var(--accent); text-decoration:none; }
+    .rel-tag { font-size:11px; font-weight:700; color:#94a3b8; }
+</style>
 </head>
 <body>
   <div class="wrap">
-    <div class="crumb"><a href="../">&larr; PRGROW Suite</a> / TabVault (Chrome &amp; Edge)</div>
+    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / TabVault (Browser Extension)</div>
     <h1>TabVault &mdash; Offline Tab &amp; Session Manager</h1>
-    <p class="lead">100% local browser workspace &amp; session manager with instant fuzzy tab search, 1-click duplicate tab closer, JSON backup, and automatic 30-minute crash snapshots.</p>
+    <span class="sub-pill">100% OFFLINE MV3 &middot; FREE + PRO $6.99 LIFETIME</span>
+    <p class="lead">Instant fuzzy tab search across all windows, 1-click workspace saving &amp; restoring, duplicate tab cleaner, JSON backup, and automatic 30-minute crash snapshots — 100% offline.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://microsoftedge.microsoft.com/addons/detail/ahpenkboegfgnidhaclloeechpaphdap">Add to Microsoft Edge &rarr;</a><a class="cta-sec" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-tabvault/">Add to Firefox &rarr;</a>
+    </div>
     <div class="card">
-      <h2>Quick Start</h2>
+      <h2>Quick Start &amp; Features</h2>
       <ul>
-        <li>Click <strong>TabVault</strong> (or press <code>Alt+Shift+T</code>) and start typing to fuzzy-jump straight to any open tab across all windows.</li>
-        <li>Name a workspace and click <strong>+ Save Window</strong> to archive your current tabs locally, or click <strong>Dedupe</strong> to close duplicate unpinned tabs in one click.</li>
-        <li>Open the <strong>Snapshots</strong> tab anytime to recover from accidental browser closes, or use <strong>Export / Import</strong> for portable JSON workspace backups.</li>
+        <li>Search across 100+ open tabs by title or URL in milliseconds and jump directly to the right tab.</li>
+        <li>Save full browser windows into named <strong>Workspaces</strong> and restore them anytime without needing a cloud account.</li>
+        <li>Clear duplicate tabs in 1 click and protect your work with automatic <strong>30-minute local crash snapshots</strong> and JSON export/import.</li>
+        <li>Zero cloud sync servers, zero account login, 100% local storage.</li>
       </ul>
     </div>
+    <div class="card"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How is TabVault different from Workona or cloud tab managers?</summary><p>TabVault requires no account and never sends your browsing history or open URLs to external servers — every workspace and snapshot stays local with instant JSON backup.</p></details><details class="faq-item"><summary>Where is TabVault available?</summary><p>TabVault is live on Microsoft Edge Add-ons and Firefox Add-ons today (Chrome Web Store rollout queued).</p></details></div>
+    <div class="card"><h2>Related Offline Tools</h2><div class="rel-grid"><a class="rel-card" href="../clipreply/"><span class="rel-tag">FREE + PRO $9.99 LIFETIME</span><strong>ClipReply — Offline Text Expander</strong></a><a class="rel-card" href="../tablesnap/"><span class="rel-tag">FREE + PRO $7.99 LIFETIME</span><strong>TableSnap — Clean Table to Sheets &amp; CSV</strong></a><a class="rel-card" href="../snapdesk/"><span class="rel-tag">Windows 11 · $5.99 + 7-Day Trial</span><strong>SnapDesk — Window Layouts</strong></a></div></div>
     <div class="card">
       <h2>Privacy &amp; Support</h2>
       <ul>
-        <li>100% local &amp; offline Manifest V3 &mdash; zero cloud sync, zero browsing telemetry.</li>
-        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/tabvault/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a></li>
+        <li>100% local Manifest V3 browser extension &mdash; zero cloud scraping, zero keylogging, zero subscriptions.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/tabvault/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a> &middot; <a href="../">Browse all 25 SlateDesk tools</a></li>
       </ul>
     </div>
   </div>

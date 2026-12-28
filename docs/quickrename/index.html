@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuickRename — Batch File Renamer with Live Preview &amp; 1-Click Undo (Windows 11)</title>
+  <meta name="description" content="Batch rename hundreds of photos, invoices, and files offline on Windows 11 with live before/after preview, Regex Find &amp; Replace, numbering, and 1-click Undo." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/quickrename/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="QuickRename — Batch File Renamer with Live Preview &amp; 1-Click Undo (Windows 11)" />
+  <meta property="og:description" content="Batch rename hundreds of photos, invoices, and files offline on Windows 11 with live before/after preview, Regex Find &amp; Replace, numbering, and 1-click Undo." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/quickrename/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/quickrename-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="QuickRename — Batch File Renamer with Live Preview &amp; 1-Click Undo (Windows 11)" />
+  <meta name="twitter:description" content="Batch rename hundreds of photos, invoices, and files offline on Windows 11 with live before/after preview, Regex Find &amp; Replace, numbering, and 1-click Undo." />
+  <meta name="twitter:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/quickrename-hero.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "QuickRename - Batch File Renamer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 11, Windows 10", "url": "https://prgrow.github.io/prgrow-marketplace-docs/quickrename/", "downloadUrl": "https://apps.microsoft.com/detail/9P46XQTW2V15", "image": "https://prgrow.github.io/prgrow-marketplace-docs/media/quickrename-hero.jpg", "description": "Batch rename hundreds of photos, invoices, and files offline on Windows 11 with live before/after preview, Regex Find & Replace, numbering, and 1-click Undo.", "publisher": {"@type": "Organization", "name": "PRGROW / SlateDesk", "url": "https://prgrow.github.io/prgrow-marketplace-docs/"}, "offers": {"@type": "Offer", "price": "4.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://apps.microsoft.com/detail/9P46XQTW2V15"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I undo a batch rename if I make a mistake?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. QuickRename saves a local rename manifest for your last batch so clicking 1-Click Undo restores every file back to its original filename."}}, {"@type": "Question", "name": "Does QuickRename handle overlapping renames like swapping file1 and file2?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. QuickRename uses a collision-safe two-phase rename via temporary staging names so overlapping filename swaps never fail or overwrite data."}}, {"@type": "Question", "name": "Does it support Regular Expressions (Regex)?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Toggle Regex mode in Find &amp; Replace to use full .NET regular expressions and capture groups like $1 with real-time preview."}}]}</script>
+  <style>
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#10b981; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 52%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:920px; margin:0 auto; padding:38px 22px 68px; }
+    .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
+    .hero-head { display:flex; align-items:center; gap:18px; margin-bottom:12px; }
+    .app-icon { width:64px; height:64px; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+    h1 { font-size:38px; margin:0; line-height:1.15; letter-spacing:-0.4px; }
+    .sub-pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-top:6px; }
+    .lead { color:var(--muted); font-size:18px; margin:12px 0 22px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px; }
+    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; font-size:15px; }
+    .cta-btn:hover { text-decoration:none; opacity:0.92; }
+    .cta-sec { display:inline-block; background:#182334; color:#e2e8f0; border:1px solid #334155; font-weight:700; padding:10px 18px; border-radius:10px; font-size:14.5px; }
+    .cta-sec:hover { text-decoration:none; border-color:var(--accent); }
+    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
+    h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
+    ul { margin:0; padding-left:20px; color:#cbd5e1; }
+    li { margin-bottom:8px; }
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
+    .faq-item { border-top:1px solid #223044; padding:12px 0; }
+    .faq-item:first-of-type { border-top:0; padding-top:4px; }
+    .faq-item summary { cursor:pointer; font-weight:700; color:#f8fafc; font-size:15.5px; }
+    .faq-item p { margin:8px 0 0; color:#cbd5e1; font-size:14.5px; }
+    .rel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media (max-width:720px) { .rel-grid { grid-template-columns:1fr; } h1 { font-size:30px; } }
+    .rel-card { background:#0e1520; border:1px solid #24364e; border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; color:#f1f5f9; }
+    .rel-card:hover { border-color:var(--accent); text-decoration:none; }
+    .rel-tag { font-size:11px; font-weight:700; color:#94a3b8; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / QuickRename (Windows 11)</div>
+    <div class="hero-head">
+      <img class="app-icon" src="../media/quickrename-icon.png" alt="QuickRename icon" />
+      <div>
+        <h1>QuickRename &mdash; Batch File Renamer</h1>
+        <span class="sub-pill">100% OFFLINE &middot; WINDOWS 11 &middot; $4.99 ONE-TIME + 7-DAY FREE TRIAL</span>
+      </div>
+    </div>
+    <p class="lead">Rename hundreds of photos, invoices, PDFs, or downloads in seconds with live before-and-after preview, Regex Find & Replace, smart padded numbering, collision guard, and 1-click Undo.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://apps.microsoft.com/detail/9P46XQTW2V15">Get QuickRename on Microsoft Store &mdash; $4.99 (7-Day Free Trial) &rarr;</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/quickrename/PRIVACY.md">Privacy Policy</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">Support</a>
+    </div>
+    <img class="demo-img" src="../media/quickrename-hero.jpg" alt="QuickRename for Windows 11 preview" />
+    <div class="card">
+      <h2>Key Features &amp; Quick Start</h2>
+      <ul>
+        <li>Drag and drop files or folders (with optional subfolder recursion) to inspect every new filename in the live <strong>Before &rarr; After Preview</strong> before touching disk.</li>
+        <li>Compose rules cleanly: <strong>Find &amp; Replace</strong> (plain text or full <strong>Regex</strong>), custom <strong>Prefix/Suffix</strong>, padded numbering (<code>001, 002</code>), modified date stamps (<code>YYYY-MM-DD</code>), case cleanup, and extension swaps.</li>
+        <li>Built-in <strong>Collision Guard</strong> flags duplicate names and invalid characters instantly, and a safe <strong>two-phase NTFS rename</strong> prevents swap overwrites.</li>
+        <li>Click <strong>Undo Last Batch</strong> anytime to restore the entire rename operation in one click.</li>
+      </ul>
+    </div>
+    <div class="card"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>Can I undo a batch rename if I make a mistake?</summary><p>Yes. QuickRename saves a local rename manifest for your last batch so clicking <strong>1-Click Undo</strong> restores every file back to its original filename.</p></details><details class="faq-item"><summary>Does QuickRename handle overlapping renames like swapping file1 and file2?</summary><p>Yes. QuickRename uses a collision-safe two-phase rename via temporary staging names so overlapping filename swaps never fail or overwrite data.</p></details><details class="faq-item"><summary>Does it support Regular Expressions (Regex)?</summary><p>Yes. Toggle Regex mode in Find &amp; Replace to use full .NET regular expressions and capture groups like <code>$1</code> with real-time preview.</p></details></div>
+    <div class="card"><h2>Related Offline Tools</h2><div class="rel-grid"><a class="rel-card" href="../offlinepdf/"><span class="rel-tag">Windows 11 · $5.99 + 7-Day Trial</span><strong>OfflinePDF — Merge &amp; Split PDF</strong></a><a class="rel-card" href="../dropconvert/"><span class="rel-tag">Windows 11 · $4.99 + 7-Day Trial</span><strong>DropConvert — Image Converter</strong></a><a class="rel-card" href="../colordrop/"><span class="rel-tag">Windows 11 · $3.99 + 7-Day Trial</span><strong>ColorDrop — Screen Color Picker</strong></a></div></div>
+    <div class="card">
+      <h2>Privacy &amp; Support</h2>
+      <ul>
+        <li>100% offline native desktop utility &mdash; zero cloud uploads, zero accounts, zero subscriptions, zero telemetry.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/quickrename/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a> &middot; <a href="../">Browse all 25 SlateDesk tools</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

@@ -3,42 +3,77 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ClipReply — Offline Text Expander Setup Guide &amp; Privacy</title>
+  <title>ClipReply — Offline Browser Text Expander &amp; Snippet Templates (No Cloud)</title>
+  <meta name="description" content="Expand short triggers like ;intro or ;followup into full templates with live {{date}} tokens inside Gmail, Slack, and web forms — 100% offline, zero keylogging." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/clipreply/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ClipReply — Offline Browser Text Expander &amp; Snippet Templates (No Cloud)" />
+  <meta property="og:description" content="Expand short triggers like ;intro or ;followup into full templates with live {{date}} tokens inside Gmail, Slack, and web forms — 100% offline, zero keylogging." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/clipreply/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/og-suite.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClipReply - Offline Text Expander", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Microsoft Edge, Firefox", "url": "https://prgrow.github.io/prgrow-marketplace-docs/clipreply/", "downloadUrl": "https://microsoftedge.microsoft.com/addons/detail/fcldpeagkeakebeoioianfijfnlnfgnn", "description": "Expand short triggers like ;intro or ;followup into full templates with live {{date}} tokens inside Gmail, Slack, and web forms — 100% offline, zero keylogging.", "publisher": {"@type": "Organization", "name": "PRGROW / SlateDesk", "url": "https://prgrow.github.io/prgrow-marketplace-docs/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://microsoftedge.microsoft.com/addons/detail/fcldpeagkeakebeoioianfijfnlnfgnn"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why use an offline text expander instead of cloud tools?", "acceptedAnswer": {"@type": "Answer", "text": "Cloud text expanders monitor typed text on every website and require monthly subscriptions. ClipReply runs 100% locally in your browser with a one-time $9.99 Pro unlock."}}, {"@type": "Question", "name": "Does ClipReply work in Gmail and Outlook Web?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. ClipReply supports standard inputs, textareas, and contentEditable editors used by Gmail, Outlook Web, Slack, and support desks."}}]}</script>
   <style>
-    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#a78bfa; }
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#f59e0b; }
     * { box-sizing:border-box; }
-    body { margin:0; background:radial-gradient(circle at 15% 0%, #1c1330, var(--bg) 50%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 52%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
     a { color:var(--accent); text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .wrap { max-width:900px; margin:0 auto; padding:40px 22px 64px; }
+    .wrap { max-width:920px; margin:0 auto; padding:38px 22px 68px; }
     .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
-    h1 { font-size:40px; margin:0 0 10px; }
-    .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+    .hero-head { display:flex; align-items:center; gap:18px; margin-bottom:12px; }
+    .app-icon { width:64px; height:64px; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+    h1 { font-size:38px; margin:0; line-height:1.15; letter-spacing:-0.4px; }
+    .sub-pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-top:6px; }
+    .lead { color:var(--muted); font-size:18px; margin:12px 0 22px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px; }
+    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; font-size:15px; }
+    .cta-btn:hover { text-decoration:none; opacity:0.92; }
+    .cta-sec { display:inline-block; background:#182334; color:#e2e8f0; border:1px solid #334155; font-weight:700; padding:10px 18px; border-radius:10px; font-size:14.5px; }
+    .cta-sec:hover { text-decoration:none; border-color:var(--accent); }
+    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
     h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
     ul { margin:0; padding-left:20px; color:#cbd5e1; }
     li { margin-bottom:8px; }
-    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#c4b5fd; font-size:14px; }
-  </style>
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
+    .faq-item { border-top:1px solid #223044; padding:12px 0; }
+    .faq-item:first-of-type { border-top:0; padding-top:4px; }
+    .faq-item summary { cursor:pointer; font-weight:700; color:#f8fafc; font-size:15.5px; }
+    .faq-item p { margin:8px 0 0; color:#cbd5e1; font-size:14.5px; }
+    .rel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media (max-width:720px) { .rel-grid { grid-template-columns:1fr; } h1 { font-size:30px; } }
+    .rel-card { background:#0e1520; border:1px solid #24364e; border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; color:#f1f5f9; }
+    .rel-card:hover { border-color:var(--accent); text-decoration:none; }
+    .rel-tag { font-size:11px; font-weight:700; color:#94a3b8; }
+</style>
 </head>
 <body>
   <div class="wrap">
-    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / ClipReply (Chrome &amp; Edge)</div>
+    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / ClipReply (Browser Extension)</div>
     <h1>ClipReply &mdash; Offline Text Expander</h1>
-    <p class="lead">Type short triggers like <code>;intro</code> or <code>;followup</code> in Gmail, Slack, LinkedIn, Zendesk, or any web form to expand reusable templates with live <code>{{date}}</code>, <code>{{day}}</code>, and <code>{{time}}</code> tokens &mdash; 100% locally offline.</p>
+    <span class="sub-pill">100% OFFLINE MV3 &middot; FREE + PRO $9.99 LIFETIME</span>
+    <p class="lead">Type short triggers like <code>;intro</code> or <code>;followup</code> in Gmail, Slack, CRMs, and web forms to expand reusable templates with live <code>{{date}}</code> tokens — zero cloud keylogging.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://microsoftedge.microsoft.com/addons/detail/fcldpeagkeakebeoioianfijfnlnfgnn">Add to Microsoft Edge &rarr;</a><a class="cta-sec" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-clipreply/">Add to Firefox &rarr;</a>
+    </div>
     <div class="card">
-      <h2>Quick Start</h2>
+      <h2>Quick Start &amp; Features</h2>
       <ul>
-        <li>Click the <strong>ClipReply</strong> toolbar icon to inspect the 5 starter snippets or add your own trigger (e.g. <code>;sig</code>, <code>;pricing</code>).</li>
-        <li>Type any saved trigger inside an email, chat, or web input &mdash; it expands instantaneously in place without sending keystrokes to any cloud server.</li>
-        <li><strong>Free Forever:</strong> up to 8 custom snippets &amp; instant 1-click Copy. <strong>Optional Pro ($9.99 Lifetime):</strong> unlimited snippets &amp; JSON team library Export/Import.</li>
+        <li>Create instant shortcodes (like <code>;sig</code>, <code>;zoom</code>, <code>;invoice</code>) that expand cleanly inside inputs, textareas, and rich editors.</li>
+        <li>Use dynamic tokens like <code>{{date}}</code>, <code>{{time}}</code>, and <code>{{clipboard}}</code> for fast, personalized replies.</li>
+        <li>Export and import your snippet library as portable local JSON anytime.</li>
+        <li>100% local browser execution — never uploads what you type to third-party servers.</li>
       </ul>
     </div>
+    <div class="card"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>Why use an offline text expander instead of cloud tools?</summary><p>Cloud text expanders monitor typed text on every website and require monthly subscriptions. ClipReply runs 100% locally in your browser with a one-time $9.99 Pro unlock.</p></details><details class="faq-item"><summary>Does ClipReply work in Gmail and Outlook Web?</summary><p>Yes. ClipReply supports standard inputs, textareas, and contentEditable editors used by Gmail, Outlook Web, Slack, and support desks.</p></details></div>
+    <div class="card"><h2>Related Offline Tools</h2><div class="rel-grid"><a class="rel-card" href="../clipvault/"><span class="rel-tag">Windows 11 · $4.99 + 7-Day Trial</span><strong>ClipVault — Smart Clipboard</strong></a><a class="rel-card" href="../tabvault/"><span class="rel-tag">FREE + PRO $6.99 LIFETIME</span><strong>TabVault — Offline Tab &amp; Session Manager</strong></a><a class="rel-card" href="../tablesnap/"><span class="rel-tag">FREE + PRO $7.99 LIFETIME</span><strong>TableSnap — Clean Table to Sheets &amp; CSV</strong></a></div></div>
     <div class="card">
       <h2>Privacy &amp; Support</h2>
       <ul>
-        <li>Zero cloud keylogging &mdash; all expansion executes locally in your browser.</li>
-        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/clipreply/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a></li>
+        <li>100% local Manifest V3 browser extension &mdash; zero cloud scraping, zero keylogging, zero subscriptions.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/clipreply/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a> &middot; <a href="../">Browse all 25 SlateDesk tools</a></li>
       </ul>
     </div>
   </div>

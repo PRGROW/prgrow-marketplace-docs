@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StayAwake — Keep Windows 11 Screen &amp; PC Awake Without Mouse Jiggling</title>
+  <meta name="description" content="Keep your Windows 11 PC and screen awake with 1-click countdown timers, app-triggered auto-awake, and laptop battery floor safety using native power assertions." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/stayawake/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="StayAwake — Keep Windows 11 Screen &amp; PC Awake Without Mouse Jiggling" />
+  <meta property="og:description" content="Keep your Windows 11 PC and screen awake with 1-click countdown timers, app-triggered auto-awake, and laptop battery floor safety using native power assertions." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/stayawake/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/stayawake-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="StayAwake — Keep Windows 11 Screen &amp; PC Awake Without Mouse Jiggling" />
+  <meta name="twitter:description" content="Keep your Windows 11 PC and screen awake with 1-click countdown timers, app-triggered auto-awake, and laptop battery floor safety using native power assertions." />
+  <meta name="twitter:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/stayawake-hero.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "StayAwake - Keep Screen Awake", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 11, Windows 10", "url": "https://prgrow.github.io/prgrow-marketplace-docs/stayawake/", "downloadUrl": "https://apps.microsoft.com/detail/9P8Q2PK06VT6", "image": "https://prgrow.github.io/prgrow-marketplace-docs/media/stayawake-hero.jpg", "description": "Keep your Windows 11 PC and screen awake with 1-click countdown timers, app-triggered auto-awake, and laptop battery floor safety using native power assertions.", "publisher": {"@type": "Organization", "name": "PRGROW / SlateDesk", "url": "https://prgrow.github.io/prgrow-marketplace-docs/"}, "offers": {"@type": "Offer", "price": "3.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://apps.microsoft.com/detail/9P8Q2PK06VT6"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does StayAwake simulate mouse movement or keystrokes?", "acceptedAnswer": {"@type": "Answer", "text": "No. StayAwake uses official native Windows power assertions (SetThreadExecutionState), so it never interferes with typing, full-screen games, or remote desktop sessions."}}, {"@type": "Question", "name": "Can my monitor still turn off while downloads finish?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Toggle Display-On off to keep the system awake for overnight renders, backups, or downloads while allowing your monitor to sleep normally."}}, {"@type": "Question", "name": "Will it drain my laptop battery dead?", "acceptedAnswer": {"@type": "Answer", "text": "No. Enable the Laptop Battery Floor Guard to automatically pause StayAwake if battery power drops below your selected threshold."}}]}</script>
+  <style>
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#f59e0b; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 52%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:920px; margin:0 auto; padding:38px 22px 68px; }
+    .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
+    .hero-head { display:flex; align-items:center; gap:18px; margin-bottom:12px; }
+    .app-icon { width:64px; height:64px; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+    h1 { font-size:38px; margin:0; line-height:1.15; letter-spacing:-0.4px; }
+    .sub-pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-top:6px; }
+    .lead { color:var(--muted); font-size:18px; margin:12px 0 22px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px; }
+    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; font-size:15px; }
+    .cta-btn:hover { text-decoration:none; opacity:0.92; }
+    .cta-sec { display:inline-block; background:#182334; color:#e2e8f0; border:1px solid #334155; font-weight:700; padding:10px 18px; border-radius:10px; font-size:14.5px; }
+    .cta-sec:hover { text-decoration:none; border-color:var(--accent); }
+    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
+    h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
+    ul { margin:0; padding-left:20px; color:#cbd5e1; }
+    li { margin-bottom:8px; }
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
+    .faq-item { border-top:1px solid #223044; padding:12px 0; }
+    .faq-item:first-of-type { border-top:0; padding-top:4px; }
+    .faq-item summary { cursor:pointer; font-weight:700; color:#f8fafc; font-size:15.5px; }
+    .faq-item p { margin:8px 0 0; color:#cbd5e1; font-size:14.5px; }
+    .rel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media (max-width:720px) { .rel-grid { grid-template-columns:1fr; } h1 { font-size:30px; } }
+    .rel-card { background:#0e1520; border:1px solid #24364e; border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; color:#f1f5f9; }
+    .rel-card:hover { border-color:var(--accent); text-decoration:none; }
+    .rel-tag { font-size:11px; font-weight:700; color:#94a3b8; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / StayAwake (Windows 11)</div>
+    <div class="hero-head">
+      <img class="app-icon" src="../media/stayawake-icon.png" alt="StayAwake icon" />
+      <div>
+        <h1>StayAwake &mdash; Keep Screen Awake</h1>
+        <span class="sub-pill">100% OFFLINE &middot; WINDOWS 11 &middot; $3.99 ONE-TIME + 7-DAY FREE TRIAL</span>
+      </div>
+    </div>
+    <p class="lead">Keep your Windows 11 screen and PC awake cleanly with 1-click countdown timers, app-triggered auto-awake, and laptop battery safety — zero fake mouse jiggling.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://apps.microsoft.com/detail/9P8Q2PK06VT6">Get StayAwake on Microsoft Store &mdash; $3.99 (7-Day Free Trial) &rarr;</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/stayawake/PRIVACY.md">Privacy Policy</a>
+      <a class="cta-sec" href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">Support</a>
+    </div>
+    <img class="demo-img" src="../media/stayawake-hero.jpg" alt="StayAwake for Windows 11 preview" />
+    <div class="card">
+      <h2>Key Features &amp; Quick Start</h2>
+      <ul>
+        <li>Tap <strong>1-Click Countdown Timers</strong> (<code>15m</code>, <code>30m</code>, <code>1h</code>, <code>2h</code>, <code>4h</code>, or <code>Indefinite</code>) — Windows sleep automatically resumes when the timer ends.</li>
+        <li>Configure <strong>App-Triggered Auto-Awake</strong> so your PC stays awake automatically whenever chosen apps (OBS, HandBrake, Blender, Steam, backups, meetings) are running.</li>
+        <li>Switch between <strong>Keep Display &amp; PC Awake</strong> (for presentations/dashboards) or <strong>PC Awake Only</strong> (lets your monitor turn off while overnight downloads finish).</li>
+        <li>Built-in <strong>Laptop Battery Floor Guard</strong> automatically pauses below your chosen battery threshold (e.g. 20%), plus global <code>Ctrl+Alt+A</code> toggle.</li>
+      </ul>
+    </div>
+    <div class="card"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>Does StayAwake simulate mouse movement or keystrokes?</summary><p>No. StayAwake uses official native Windows power assertions (<code>SetThreadExecutionState</code>), so it never interferes with typing, full-screen games, or remote desktop sessions.</p></details><details class="faq-item"><summary>Can my monitor still turn off while downloads finish?</summary><p>Yes. Toggle Display-On off to keep the system awake for overnight renders, backups, or downloads while allowing your monitor to sleep normally.</p></details><details class="faq-item"><summary>Will it drain my laptop battery dead?</summary><p>No. Enable the Laptop Battery Floor Guard to automatically pause StayAwake if battery power drops below your selected threshold.</p></details></div>
+    <div class="card"><h2>Related Offline Tools</h2><div class="rel-grid"><a class="rel-card" href="../focusdim/"><span class="rel-tag">Windows 11 · $4.99 + 7-Day Trial</span><strong>FocusDim — OLED Dimmer</strong></a><a class="rel-card" href="../capsglow/"><span class="rel-tag">Windows 11 · $3.99 + 7-Day Trial</span><strong>CapsGlow — Caps Lock Indicator</strong></a><a class="rel-card" href="../vitalsbar/"><span class="rel-tag">Windows 11 · $4.99 + 7-Day Trial</span><strong>VitalsBar — PC Telemetry</strong></a></div></div>
+    <div class="card">
+      <h2>Privacy &amp; Support</h2>
+      <ul>
+        <li>100% offline native desktop utility &mdash; zero cloud uploads, zero accounts, zero subscriptions, zero telemetry.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/stayawake/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a> &middot; <a href="../">Browse all 25 SlateDesk tools</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

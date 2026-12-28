@@ -3,42 +3,77 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DealLens — Real Estate Deal Calculator Setup Guide &amp; Privacy</title>
+  <title>DealLens — Real Estate Cash Flow, Cap Rate &amp; DSCR Side-Panel Calculator</title>
+  <meta name="description" content="Analyze rental properties directly beside any listing with 1-click price scan, Cash Flow, Cap Rate, Cash-on-Cash ROI, DSCR, side-by-side comparison, and CSV export." />
+  <link rel="canonical" href="https://prgrow.github.io/prgrow-marketplace-docs/deallens/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DealLens — Real Estate Cash Flow, Cap Rate &amp; DSCR Side-Panel Calculator" />
+  <meta property="og:description" content="Analyze rental properties directly beside any listing with 1-click price scan, Cash Flow, Cap Rate, Cash-on-Cash ROI, DSCR, side-by-side comparison, and CSV export." />
+  <meta property="og:url" content="https://prgrow.github.io/prgrow-marketplace-docs/deallens/" />
+  <meta property="og:image" content="https://prgrow.github.io/prgrow-marketplace-docs/media/og-suite.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DealLens - Real Estate Deal Calculator", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Microsoft Edge, Firefox", "url": "https://prgrow.github.io/prgrow-marketplace-docs/deallens/", "downloadUrl": "https://addons.mozilla.org/en-US/firefox/addon/slatedesk-deallens/", "description": "Analyze rental properties directly beside any listing with 1-click price scan, Cash Flow, Cap Rate, Cash-on-Cash ROI, DSCR, side-by-side comparison, and CSV export.", "publisher": {"@type": "Organization", "name": "PRGROW / SlateDesk", "url": "https://prgrow.github.io/prgrow-marketplace-docs/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://addons.mozilla.org/en-US/firefox/addon/slatedesk-deallens/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does DealLens require a monthly real estate software subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. DealLens works offline with full underwriting calculations and offers a single one-time $14.99 Pro upgrade for unlimited saved deals and CSV/Markdown exports."}}, {"@type": "Question", "name": "Which browsers support DealLens?", "acceptedAnswer": {"@type": "Answer", "text": "DealLens is live on Firefox Add-ons right now, with Microsoft Edge Add-ons currently in final store review."}}]}</script>
   <style>
-    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#34d399; }
+    :root { --bg:#080c11; --card:#131b26; --border:#243346; --text:#f1f5f9; --muted:#94a3b8; --accent:#10b981; }
     * { box-sizing:border-box; }
-    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d281f, var(--bg) 50%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
+    body { margin:0; background:radial-gradient(circle at 15% 0%, #0d2233, var(--bg) 52%); color:var(--text); font:16px/1.65 -apple-system,Segoe UI,sans-serif; }
     a { color:var(--accent); text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .wrap { max-width:900px; margin:0 auto; padding:40px 22px 64px; }
+    .wrap { max-width:920px; margin:0 auto; padding:38px 22px 68px; }
     .crumb { font-size:14px; color:var(--muted); margin-bottom:18px; }
-    h1 { font-size:40px; margin:0 0 10px; }
-    .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+    .hero-head { display:flex; align-items:center; gap:18px; margin-bottom:12px; }
+    .app-icon { width:64px; height:64px; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+    h1 { font-size:38px; margin:0; line-height:1.15; letter-spacing:-0.4px; }
+    .sub-pill { display:inline-block; font-size:12px; font-weight:800; padding:3px 10px; border-radius:999px; background:#0d3b2e; color:#a7f3d0; border:1px solid #10b98166; margin-top:6px; }
+    .lead { color:var(--muted); font-size:18px; margin:12px 0 22px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px; }
+    .cta-btn { display:inline-block; background:var(--accent); color:#090d13; font-weight:800; padding:11px 20px; border-radius:10px; font-size:15px; }
+    .cta-btn:hover { text-decoration:none; opacity:0.92; }
+    .cta-sec { display:inline-block; background:#182334; color:#e2e8f0; border:1px solid #334155; font-weight:700; padding:10px 18px; border-radius:10px; font-size:14.5px; }
+    .cta-sec:hover { text-decoration:none; border-color:var(--accent); }
+    .demo-img { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin:0 0 22px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
     h2 { margin:0 0 12px; font-size:21px; color:#e2e8f0; }
     ul { margin:0; padding-left:20px; color:#cbd5e1; }
     li { margin-bottom:8px; }
-    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#6ee7b7; font-size:14px; }
-  </style>
+    code { background:#0b111a; padding:2px 6px; border-radius:5px; color:#7dd3fc; font-size:14px; }
+    .faq-item { border-top:1px solid #223044; padding:12px 0; }
+    .faq-item:first-of-type { border-top:0; padding-top:4px; }
+    .faq-item summary { cursor:pointer; font-weight:700; color:#f8fafc; font-size:15.5px; }
+    .faq-item p { margin:8px 0 0; color:#cbd5e1; font-size:14.5px; }
+    .rel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media (max-width:720px) { .rel-grid { grid-template-columns:1fr; } h1 { font-size:30px; } }
+    .rel-card { background:#0e1520; border:1px solid #24364e; border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:6px; color:#f1f5f9; }
+    .rel-card:hover { border-color:var(--accent); text-decoration:none; }
+    .rel-tag { font-size:11px; font-weight:700; color:#94a3b8; }
+</style>
 </head>
 <body>
   <div class="wrap">
-    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / DealLens (Chrome &amp; Edge)</div>
+    <div class="crumb"><a href="../">&larr; SlateDesk Suite</a> / DealLens (Browser Extension)</div>
     <h1>DealLens &mdash; Real Estate Deal Calculator</h1>
-    <p class="lead">Docked dark-glass browser Side Panel that analyzes Monthly Cash Flow, Cap Rate, Cash-on-Cash ROI, DSCR, and Total Cash Needed right alongside any property listing.</p>
+    <span class="sub-pill">100% OFFLINE MV3 &middot; FREE + PRO $14.99 LIFETIME</span>
+    <p class="lead">Side-panel real estate investment analyzer calculating monthly Cash Flow, Cap Rate, Cash-on-Cash ROI &amp; DSCR directly alongside property listings with 1-click scan and CSV/Markdown reports.</p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://addons.mozilla.org/en-US/firefox/addon/slatedesk-deallens/">Add to Firefox &rarr;</a>
+    </div>
     <div class="card">
-      <h2>Quick Start</h2>
+      <h2>Quick Start &amp; Features</h2>
       <ul>
-        <li>Open any property listing (Zillow, Redfin, Realtor.com, LoopNet, etc.) and click the <strong>DealLens</strong> icon to dock the Side Panel beside the page.</li>
-        <li>Click <strong>Scan Active Listing Page</strong> to auto-fill price, HOA, and rent estimates locally, then adjust down payment, interest rate, rehab, taxes, and reserves for instant live math.</li>
-        <li><strong>Free Forever:</strong> Full live calculator, 1-click listing scan &amp; up to 3 saved deals. <strong>Optional Pro ($14.99 Lifetime):</strong> Unlimited saved deals comparison, CSV export &amp; Markdown Deal Sheet report.</li>
+        <li>Open the DealLens panel right next to any real estate listing and click <strong>Scan Listing</strong> to pre-fill price, taxes, beds/baths, and square footage.</li>
+        <li>Instantly model mortgage P&amp;I, vacancy, maintenance, CapEx, management fees, <strong>Net Cash Flow</strong>, <strong>Cap Rate</strong>, <strong>Cash-on-Cash ROI</strong>, and <strong>DSCR</strong>.</li>
+        <li>Save deals locally for side-by-side comparison and export clean CSV or Markdown underwriting summaries.</li>
+        <li>100% local browser storage — no subscriptions, no broker lead capture.</li>
       </ul>
     </div>
+    <div class="card"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>Does DealLens require a monthly real estate software subscription?</summary><p>No. DealLens works offline with full underwriting calculations and offers a single one-time $14.99 Pro upgrade for unlimited saved deals and CSV/Markdown exports.</p></details><details class="faq-item"><summary>Which browsers support DealLens?</summary><p>DealLens is live on Firefox Add-ons right now, with Microsoft Edge Add-ons currently in final store review.</p></details></div>
+    <div class="card"><h2>Related Offline Tools</h2><div class="rel-grid"><a class="rel-card" href="../tablesnap/"><span class="rel-tag">FREE + PRO $7.99 LIFETIME</span><strong>TableSnap — Clean Table to Sheets &amp; CSV</strong></a><a class="rel-card" href="../offlinepdf/"><span class="rel-tag">Windows 11 · $5.99 + 7-Day Trial</span><strong>OfflinePDF — Merge &amp; Split PDF</strong></a><a class="rel-card" href="../redactshot/"><span class="rel-tag">FREE + PRO $9.99 LIFETIME</span><strong>RedactShot — Screenshot &amp; Blur Redactor</strong></a></div></div>
     <div class="card">
       <h2>Privacy &amp; Support</h2>
       <ul>
-        <li>100% local offline math &amp; storage &mdash; your saved deals stay exclusively on your computer.</li>
-        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deallens/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a></li>
+        <li>100% local Manifest V3 browser extension &mdash; zero cloud scraping, zero keylogging, zero subscriptions.</li>
+        <li><a href="https://github.com/PRGROW/prgrow-marketplace-docs/blob/main/deallens/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/PRGROW/prgrow-marketplace-docs/issues">GitHub Support Issues</a> &middot; <a href="../">Browse all 25 SlateDesk tools</a></li>
       </ul>
     </div>
   </div>
