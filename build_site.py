@@ -627,13 +627,25 @@ def prepare_media():
     d.text((98, 253), "14 Windows 11 Apps (7-Day Free Trials)  ·  5 Browser Extensions  ·  6 Stream Deck Plugins", font=f_sm, fill=(167, 243, 208))
 
     # Row of 7 crisp icons across bottom
-    sample_slugs = ["offlinepdf", "quickrename", "focusdim", "miclock", "colordrop", "stayawake", "capsglow"]
-    for i, s in enumerate(sample_slugs):
+    sample_slugs = [
+        ("offlinepdf", "OfflinePDF"),
+        ("quickrename", "QuickRename"),
+        ("focusdim", "FocusDim"),
+        ("miclock", "MicLock"),
+        ("colordrop", "ColorDrop"),
+        ("stayawake", "StayAwake"),
+        ("capsglow", "CapsGlow"),
+    ]
+    f_lbl = ImageFont.truetype(r"C:\Windows\Fonts\segoeuib.ttf", 18)
+    for i, (s, label) in enumerate(sample_slugs):
         p = MEDIA_DIR / f"{s}-icon.png"
         if p.exists():
             ic = Image.open(p).convert("RGBA").resize((112, 112), Image.Resampling.LANCZOS)
-            og.paste(ic, (76 + i * 154, 360), ic)
-            d.text((76 + i * 154, 488), s.capitalize(), font=ImageFont.truetype(r"C:\Windows\Fonts\segoeuib.ttf", 18), fill=(203, 213, 225))
+            x0 = 76 + i * 154
+            og.paste(ic, (x0, 360), ic)
+            bb = d.textbbox((0, 0), label, font=f_lbl)
+            tw = bb[2] - bb[0]
+            d.text((x0 + (112 - tw) // 2, 486), label, font=f_lbl, fill=(203, 213, 225))
     d.text((70, 548), "Zero Cloud Uploads  ·  Zero Subscriptions  ·  Zero Telemetry", font=f_sm, fill=(56, 189, 248))
     og.save(MEDIA_DIR / "og-suite.jpg", format="JPEG", quality=90, optimize=True)
 
