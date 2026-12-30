@@ -267,18 +267,19 @@ WINDOWS_APPS = [
         "price": "4.99",
         "accent": "#22c55e",
         "alt_to": "MSI Afterburner / HWiNFO Overlay",
-        "seo_title": "VitalsBar — Lightweight Windows 11 Floating PC Telemetry & Ping Pill",
-        "meta_desc": "Featherweight dark-glass floating CPU, GPU temp, RAM, network, and game ping pill for Windows 11 with live sparklines — zero HWiNFO or RivaTuner required.",
-        "lead": "Featherweight dark-glass floating PC telemetry &amp; game ping pill with expandable 6-card live sparklines and click-through overlay mode — zero HWiNFO or RivaTuner required.",
+        "seo_title": "VitalsBar — Floating Windows 11 PC Telemetry, GPU, Jitter & Packet Loss HUD",
+        "meta_desc": "Featherweight floating CPU, NVIDIA/AMD/Intel GPU, RAM, Wi-Fi, ping/jitter/packet loss & top-process HUD for Windows 11 with OLED Black theme and CSV logging — zero HWiNFO.",
+        "lead": "Featherweight floating PC telemetry &amp; game ping HUD with universal NVIDIA/AMD/Intel GPU support, Top 3 CPU/RAM culprits, Jitter &amp; Packet Loss diagnostics, OLED Black theme, global hotkeys, and 1-click CSV logging — zero HWiNFO required.",
         "bullets": [
-            "Monitor live <strong>CPU Load</strong>, <strong>NVIDIA NVML GPU Temp &amp; Load</strong>, <strong>RAM</strong>, <strong>Disk/Net Throughput</strong>, and <strong>Game Ping</strong> in a sleek minimal desktop pill.",
-            "Click to expand 6 live sparkline cards or toggle <strong>Click-Through Overlay Mode</strong> to keep vitals pinned while gaming or streaming.",
-            "Configurable thermal &amp; high-ping alert thresholds highlight spikes instantly.",
-            "100% standalone native Windows utility — no background driver installers or heavy telemetry suites.",
+            "<strong>Universal GPU &amp; Hardware Telemetry:</strong> Live CPU, RAM, Disk, Battery/Uptime, universal <strong>AMD &amp; Intel DXGI GPU Load/VRAM</strong>, plus <strong>NVIDIA NVML Temp, Power (W), Fan % &amp; Clock MHz</strong>.",
+            "<strong>Pro Network &amp; Ping Diagnostics:</strong> Tracks live Ping, rolling <strong>Jitter (ms)</strong>, <strong>Packet Loss %</strong>, <strong>Wi-Fi Signal Strength %</strong>, and 1-click <strong>Router vs. Internet</strong> presets (<code>1.1.1.1</code> / <code>8.8.8.8</code> / auto-detected local gateway).",
+            "<strong>Top 3 CPU &amp; RAM Culprits:</strong> Spot which apps are spiking your PC instantly without opening Task Manager, plus a 1-click Task Manager launcher.",
+            "<strong>Built for Daily Use &amp; Gaming:</strong> Global hotkeys (<code>Ctrl+Alt+V</code> Show/Hide, <code>Ctrl+Alt+Shift+V</code> Click-Through Overlay), Launch at Startup, customizable pill chips, <strong>Dark Glass / Pure OLED Black / Minimal</strong> themes, multi-monitor corner snapping, editable alert thresholds (toast &amp; chime), and 1-click local <strong>CSV session logging</strong>.",
         ],
         "faqs": [
-            ("Does VitalsBar require HWiNFO or RivaTuner?", "No. VitalsBar reads native Windows performance counters and NVIDIA NVML directly with minimal CPU overhead."),
-            ("Can I drag the pill onto a secondary monitor?", "Yes. Drag VitalsBar anywhere across your desktop and lock it in click-through mode so your cursor passes right over it."),
+            ("Does VitalsBar support AMD and Intel GPUs as well as NVIDIA?", "Yes. VitalsBar v1.1 uses native Windows DXGI and GPU Performance Counters to monitor GPU load and VRAM on AMD Radeon, Intel Arc/iGPU, and NVIDIA GPUs — and layers NVIDIA NVML on top for temperature, wattage, fan speed, and clock speeds."),
+            ("Does VitalsBar require HWiNFO, RivaTuner, or admin privileges?", "No. VitalsBar is a 100% standalone native Windows 11 utility with zero kernel drivers, zero admin prompts, and zero cloud telemetry."),
+            ("How do I toggle Click-Through Overlay mode without leaving my game?", "Press <code>Ctrl+Alt+Shift+V</code> anytime to toggle Click-Through Overlay mode on or off, or press <code>Ctrl+Alt+V</code> to hide/show VitalsBar instantly."),
         ],
         "related": ["vitalsdeck-pro", "focusdim", "stayawake"],
     },
@@ -608,6 +609,10 @@ def prepare_media():
         sa = SCRATCH_DIR / f"{slug}-win" / "store_assets"
         logo = sa / "logo-300x300.png"
         hero = sa / "screenshot-1-hero-1920x1080.png"
+        if not hero.exists():
+            cands = sorted(sa.glob("screenshot-1-*.png"))
+            if cands:
+                hero = cands[0]
         if logo.exists():
             im = Image.open(logo).convert("RGBA").resize((128, 128), Image.Resampling.LANCZOS)
             im.save(MEDIA_DIR / f"{slug}-icon.png", optimize=True)
