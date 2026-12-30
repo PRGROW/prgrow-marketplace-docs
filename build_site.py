@@ -472,7 +472,7 @@ EXTENSIONS = [
         "accent": "#10b981",
         "alt_to": "BiggerPockets Calculator",
         "chrome_url": "",
-        "edge_url": "",
+        "edge_url": "https://microsoftedge.microsoft.com/addons/detail/jmhlpnnfkgecjpkchlmpgiocmgpfnkka",
         "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/slatedesk-deallens/",
         "seo_title": "DealLens — Real Estate Cash Flow, Cap Rate & DSCR Side-Panel Calculator",
         "meta_desc": "Analyze rental properties directly beside any listing with 1-click price scan, Cash Flow, Cap Rate, Cash-on-Cash ROI, DSCR, side-by-side comparison, and CSV export.",
@@ -485,7 +485,7 @@ EXTENSIONS = [
         ],
         "faqs": [
             ("Does DealLens require a monthly real estate software subscription?", "No. DealLens works offline with full underwriting calculations and offers a single one-time $14.99 Pro upgrade for unlimited saved deals and CSV/Markdown exports."),
-            ("Which browsers support DealLens?", "DealLens is live on Firefox Add-ons right now, with Microsoft Edge Add-ons currently in final store review."),
+            ("Which browsers support DealLens?", "DealLens is live on Microsoft Edge Add-ons and Firefox Add-ons today (Chrome Web Store rollout queued)."),
         ],
         "related": ["tablesnap", "offlinepdf", "redactshot"],
     },
